@@ -1,0 +1,21 @@
+{
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "cuda": "12.4",
+  "python": "3.12.5 (tags/v3.12.5:ff3bc82, Aug  6 2024, 20:45:27) [MSC v.1940 64 bit (AMD64)]",
+  "packages": {
+    "torch": "2.5.1+cu124",
+    "tabpfn": "2.2.1",
+    "numpy": "2.1.3",
+    "scikit-learn": "1.6.1",
+    "scipy": "1.15.3"
+  },
+  "checkpoint_sha256": "cf8c519c01eaf1613ee91239006d57b1c806ff5f23ac1aeb1315ba1015210e49",
+  "source_hashes": {
+    "run_external_validation.py": "e267c43a695910a122e6629be29703e78b5d187016e79780acf779eb4afda8a0",
+    "run_local_improvements.py": "e9494d5e517cf133ff4d43c2d423768a5ac8027c6977ed9e2b7ea45a82687af0",
+    "新数据集外部验证协议.md": "657ab2dab860ecc01ef0fc29d09f37029f38ffbccb256abac553ed426c179839",
+    "data\\external_validation\\manifest.json": "9f647401f8404914247aa2f5b9b11d386f6dff89524b0eb755e0842313818314",
+    "data\\external_validation\\selection_audit.json": "770e78e0a41cfabd72f8f920522abb343e6137a473d83912ebb1139034e01287",
+    "configs\\experiment.json": "ad997bf568a2c44f229a0b8ff34921dabeca2e40bd53dc5374c754b56bc5a74d"
+  }
+}

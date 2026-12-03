@@ -1,0 +1,12 @@
+{
+  "groups": 75,
+  "model_refits": 75,
+  "main_rows_reused": 75,
+  "additional_test_conditions": 150,
+  "baseline_validation_predictions": 75,
+  "predictions_this_run": 225,
+  "baseline_validations_passed": 75,
+  "raw_rows": 225,
+  "complete": true,
+  "config_sha256": "ad997bf568a2c44f229a0b8ff34921dabeca2e40bd53dc5374c754b56bc5a74d"
+}

@@ -1,0 +1,31 @@
+{
+  "extension_version": "1.0",
+  "frozen_date": "2026-11-04",
+  "base_config_sha256": "ad997bf568a2c44f229a0b8ff34921dabeca2e40bd53dc5374c754b56bc5a74d",
+  "catboost": {
+    "version": "1.2.8",
+    "params": {"iterations": 100, "depth": 6, "thread_count": 4, "task_type": "CPU", "nan_mode": "Min", "verbose": false, "allow_writing_files": false},
+    "learning_rate": "version_default_automatic_saved_after_fit",
+    "dataset_ids": [1510, 59, 40, 54, 36, 182, 1049, 1494],
+    "mask_policy": "original_bernoulli_mcar_all_predictors"
+  },
+  "mechanism": {
+    "dataset_ids": [1510, 54, 1049],
+    "anchor_feature_index": 0,
+    "anchor_names": {"1510": "V1", "54": "COMPACTNESS", "1049": "LOC_BLANK"},
+    "anchor_always_observed": true,
+    "eligible_missing_rates": [0.0, 0.1, 0.3, 0.5],
+    "mechanisms": ["mcar_anchor", "mar_like"],
+    "driver_transform": "training_empirical_CDF_midranks_scaled_to_minus1_plus1",
+    "strength": 3.0,
+    "priority": "negative_log_uniform_times_exp_negative_strength_z; choose smallest priorities",
+    "fixed_count": "floor(rate * number_of_eligible_cells)",
+    "mcar_strength": 0.0,
+    "shared_uniforms": "original_saved_train_and_test_uniform_matrices",
+    "nested_masks": true,
+    "label_used_for_missingness": false,
+    "test_values_used_for_driver_fit": false,
+    "model_configs": ["tabpfn_native", "tabpfn_median", "tabpfn_median_indicator", "rf_median", "xgb_native", "catboost_native"]
+  },
+  "expected_counts": {"catboost_main_fits": 160, "mechanism_new_fits": 540, "mechanism_reused_clean_rows": 180, "mechanism_condition_rows": 720, "new_fits_total": 700}
+}

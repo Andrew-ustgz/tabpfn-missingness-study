@@ -1,0 +1,85 @@
+{
+  "pdf": "D:\\LEGION\\Documents\\7. 2026 autumn\\Data Mining\\project\\poster\\\u6d77\u62a5\u5185\u5bb9\u4e0e\u7ec4\u5458\u4ea4\u63a5\u8bf4\u660e.pdf",
+  "pages": 12,
+  "figures": 7,
+  "external_tests": [
+    {
+      "train_missing_rate": 0.1,
+      "test_missing_rate": 0.5,
+      "method": "threshold_tuned",
+      "reference": "native",
+      "n_datasets": 3,
+      "n_nonzero": 3,
+      "mean_delta_pp": 9.56094211156892,
+      "W": 1.0,
+      "rank_biserial": 0.6666666666666666,
+      "p_exact": 0.5,
+      "p_holm6": 1.0
+    },
+    {
+      "train_missing_rate": 0.1,
+      "test_missing_rate": 0.5,
+      "method": "context_ensemble",
+      "reference": "native",
+      "n_datasets": 4,
+      "n_nonzero": 3,
+      "mean_delta_pp": 0.6419271255470022,
+      "W": 1.0,
+      "rank_biserial": 0.6666666666666666,
+      "p_exact": 0.5,
+      "p_holm6": 1.0
+    },
+    {
+      "train_missing_rate": 0.1,
+      "test_missing_rate": 0.5,
+      "method": "context_ensemble",
+      "reference": "native_12_estimators",
+      "n_datasets": 4,
+      "n_nonzero": 3,
+      "mean_delta_pp": 0.8219399301135982,
+      "W": 0.0,
+      "rank_biserial": 1.0,
+      "p_exact": 0.25,
+      "p_holm6": 1.0
+    },
+    {
+      "train_missing_rate": 0.5,
+      "test_missing_rate": 0.5,
+      "method": "threshold_tuned",
+      "reference": "native",
+      "n_datasets": 3,
+      "n_nonzero": 3,
+      "mean_delta_pp": 10.587585065837107,
+      "W": 0.0,
+      "rank_biserial": 1.0,
+      "p_exact": 0.25,
+      "p_holm6": 1.0
+    },
+    {
+      "train_missing_rate": 0.5,
+      "test_missing_rate": 0.5,
+      "method": "context_ensemble",
+      "reference": "native",
+      "n_datasets": 4,
+      "n_nonzero": 3,
+      "mean_delta_pp": -0.07486718834043948,
+      "W": 2.0,
+      "rank_biserial": -0.3333333333333333,
+      "p_exact": 0.75,
+      "p_holm6": 1.0
+    },
+    {
+      "train_missing_rate": 0.5,
+      "test_missing_rate": 0.5,
+      "method": "context_ensemble",
+      "reference": "native_12_estimators",
+      "n_datasets": 4,
+      "n_nonzero": 2,
+      "mean_delta_pp": -0.30146694869771673,
+      "W": 0,
+      "rank_biserial": -1.0,
+      "p_exact": 0.5,
+      "p_holm6": 1.0
+    }
+  ]
+}

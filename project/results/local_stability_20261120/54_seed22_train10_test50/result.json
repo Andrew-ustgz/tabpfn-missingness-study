@@ -1,0 +1,92 @@
+{
+  "status": "success",
+  "rows": [
+    {
+      "case": "54_seed22_train10_test50",
+      "openml_id": 54,
+      "split_seed": 22,
+      "split_index": 1,
+      "train_missing_rate": 0.1,
+      "test_missing_rate": 0.5,
+      "method": "native",
+      "threshold": null,
+      "origin": "new_fit",
+      "balanced_accuracy": 0.5960227272727272,
+      "macro_f1": 0.603620328122972,
+      "accuracy": 0.5941176470588235,
+      "roc_auc": null,
+      "class_recalls": [
+        0.6818181818181818,
+        0.5,
+        0.4772727272727273,
+        0.725
+      ]
+    },
+    {
+      "case": "54_seed22_train10_test50",
+      "openml_id": 54,
+      "split_seed": 22,
+      "split_index": 1,
+      "train_missing_rate": 0.1,
+      "test_missing_rate": 0.5,
+      "method": "context_ensemble",
+      "threshold": null,
+      "origin": "new_fit",
+      "balanced_accuracy": 0.6139880952380952,
+      "macro_f1": 0.6111005386851679,
+      "accuracy": 0.611764705882353,
+      "roc_auc": null,
+      "class_recalls": [
+        0.7954545454545454,
+        0.38095238095238093,
+        0.45454545454545453,
+        0.825
+      ]
+    },
+    {
+      "case": "54_seed22_train10_test50",
+      "openml_id": 54,
+      "split_seed": 22,
+      "split_index": 1,
+      "train_missing_rate": 0.1,
+      "test_missing_rate": 0.5,
+      "method": "native_12_estimators",
+      "threshold": null,
+      "origin": "new_fit",
+      "balanced_accuracy": 0.5840909090909091,
+      "macro_f1": 0.5917439117073295,
+      "accuracy": 0.5823529411764706,
+      "roc_auc": null,
+      "class_recalls": [
+        0.7272727272727273,
+        0.5,
+        0.4090909090909091,
+        0.7
+      ]
+    }
+  ],
+  "selection": {},
+  "calls": [
+    {
+      "name": "test_native",
+      "seconds": 0.4539716999279335,
+      "peak_allocated_bytes": 132550656
+    },
+    {
+      "name": "test_extra25",
+      "seconds": 0.4276746999239549,
+      "peak_allocated_bytes": 132550656
+    },
+    {
+      "name": "test_extra50",
+      "seconds": 0.4460615999996662,
+      "peak_allocated_bytes": 132550656
+    },
+    {
+      "name": "test_native12",
+      "seconds": 0.9858972999500111,
+      "peak_allocated_bytes": 132556800
+    }
+  ],
+  "reused_source_sha256": {}
+}

@@ -1,0 +1,17 @@
+mechanism,config_id,missing_rate,delta_ba_mean,datasets_improved,datasets_worse
+mar_like,tabpfn_median,0.0,0.0,0,0
+mar_like,tabpfn_median,0.1,0.002091976310726329,2,1
+mar_like,tabpfn_median,0.3,-0.0008314168470418363,1,2
+mar_like,tabpfn_median,0.5,-0.0015035398629148708,1,2
+mar_like,tabpfn_median_indicator,0.0,0.002533444564694524,2,1
+mar_like,tabpfn_median_indicator,0.1,-0.0005595764189513908,1,2
+mar_like,tabpfn_median_indicator,0.3,0.009720606361231376,2,1
+mar_like,tabpfn_median_indicator,0.5,-8.612914862914736e-05,2,1
+mcar_anchor,tabpfn_median,0.0,0.0,0,0
+mcar_anchor,tabpfn_median,0.1,0.003029739357864362,2,1
+mcar_anchor,tabpfn_median,0.3,0.0005394721019721084,2,1
+mcar_anchor,tabpfn_median,0.5,0.001398508898508892,2,1
+mcar_anchor,tabpfn_median_indicator,0.0,0.002533444564694524,2,1
+mcar_anchor,tabpfn_median_indicator,0.1,-0.008066791426166427,0,3
+mcar_anchor,tabpfn_median_indicator,0.3,0.005900072150072125,2,0
+mcar_anchor,tabpfn_median_indicator,0.5,0.0010512490981240852,2,1

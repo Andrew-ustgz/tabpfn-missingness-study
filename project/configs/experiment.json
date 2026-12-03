@@ -1,0 +1,251 @@
+{
+  "protocol_version": "1.1",
+  "frozen_date": "2026-11-03",
+  "stage": "protocol_fixed_before_model_evaluation",
+  "dataset_manifest": "configs/datasets.csv",
+  "development_dataset_ids": [
+    1510,
+    54,
+    1049
+  ],
+  "main_dataset_ids": [
+    1510,
+    59,
+    40,
+    54,
+    36,
+    182,
+    1049,
+    1494
+  ],
+  "data": {
+    "raw_directory": "data/raw",
+    "row_order": "original_arff_order",
+    "feature_policy": "numeric_predictors_only_exclude_target_ignore_and_row_identifier",
+    "expected_original_missing_values": 0,
+    "subsample": false,
+    "drop_duplicates": false,
+    "drop_constant_features": false,
+    "external_scaling": false,
+    "external_feature_selection": false,
+    "label_encoding": "sorted_original_labels_to_zero_based_integers"
+  },
+  "split": {
+    "method": "stratified_shuffle_split",
+    "train_fraction": 0.8,
+    "test_fraction": 0.2,
+    "seeds": [
+      11,
+      22,
+      33,
+      44,
+      55
+    ],
+    "development_seed_indices": [
+      0
+    ],
+    "save_indices": true
+  },
+  "missingness": {
+    "mechanism": "MCAR",
+    "rates": [
+      0.0,
+      0.1,
+      0.3,
+      0.5
+    ],
+    "mask_seeds": [
+      1729,
+      2718,
+      3141,
+      5772,
+      8119
+    ],
+    "pair_mask_seed_with_split_by_index": true,
+    "rng": "numpy.random.Generator(numpy.random.PCG64(numpy.random.SeedSequence([openml_id, split_seed, mask_seed, partition_code])))",
+    "partition_codes": {
+      "train": 0,
+      "test": 1
+    },
+    "mask_rule": "uniform_0_1_matrix < rate",
+    "nested_masks_across_rates": true,
+    "shared_masks_across_model_configs": true,
+    "mask_target": false,
+    "repair_empty_rows_or_columns": false,
+    "record_realized_rates": true,
+    "save_uniform_matrices_or_masks": true
+  },
+  "preprocessing": {
+    "imputation": "median",
+    "fit_on": "masked_training_features_only",
+    "keep_empty_features": true,
+    "all_missing_training_column_fill_value": 0.0,
+    "indicator_features": "all_original_predictors",
+    "indicator_values": "isnan_before_imputation",
+    "indicator_order": "append_in_original_predictor_order"
+  },
+  "model_seeds": [
+    101,
+    102,
+    103,
+    104,
+    105
+  ],
+  "models": {
+    "tabpfn": {
+      "package_version": "2.2.1",
+      "model_version": "v2",
+      "checkpoint_repository": "Prior-Labs/TabPFN-v2-clf",
+      "checkpoint_revision": "275f19d2add9c2c0de38f9ebaded3856599fa2e7",
+      "checkpoint_file": "tabpfn-v2-classifier-finetuned-zk73skhh.ckpt",
+      "checkpoint_sha256": "cf8c519c01eaf1613ee91239006d57b1c806ff5f23ac1aeb1315ba1015210e49",
+      "params": {
+        "device": "cuda",
+        "n_estimators": 4,
+        "fit_mode": "low_memory",
+        "n_jobs": 1,
+        "model_path": "models/tabpfn-v2-classifier-finetuned-zk73skhh.ckpt"
+      }
+    },
+    "random_forest": {
+      "package_version": "1.6.1",
+      "params": {
+        "n_estimators": 100,
+        "n_jobs": 4,
+        "class_weight": null
+      }
+    },
+    "xgboost": {
+      "package_version": "2.1.4",
+      "params": {
+        "n_estimators": 100,
+        "tree_method": "hist",
+        "device": "cpu",
+        "n_jobs": 4
+      },
+      "binary_objective": "binary:logistic",
+      "multiclass_objective": "multi:softprob"
+    }
+  },
+  "model_configs": [
+    {
+      "id": "tabpfn_native",
+      "model": "tabpfn",
+      "preprocessing": "native_nan"
+    },
+    {
+      "id": "tabpfn_median",
+      "model": "tabpfn",
+      "preprocessing": "median"
+    },
+    {
+      "id": "tabpfn_median_indicator",
+      "model": "tabpfn",
+      "preprocessing": "median_all_indicators"
+    },
+    {
+      "id": "rf_median",
+      "model": "random_forest",
+      "preprocessing": "median"
+    },
+    {
+      "id": "xgb_native",
+      "model": "xgboost",
+      "preprocessing": "native_nan"
+    }
+  ],
+  "evaluation": {
+    "primary_metric_all_tasks": "balanced_accuracy",
+    "secondary_metrics_all_tasks": [
+      "macro_f1",
+      "accuracy"
+    ],
+    "secondary_metric_binary_only": "roc_auc",
+    "positive_class_binary": 1,
+    "hard_prediction": "argmax_of_predict_proba_in_encoded_class_order",
+    "macro_f1_zero_division": 0,
+    "delta": "score_at_rate_minus_same_dataset_seed_config_score_at_zero",
+    "relative_drop_percent": "100 * (score_at_zero - score_at_rate) / score_at_zero",
+    "zero_baseline_relative_drop": null,
+    "within_dataset_summary": "mean_and_sample_std_ddof_1_over_five_splits",
+    "across_dataset_summary": "equal_weight_mean_of_dataset_means",
+    "inferential_significance_tests": false
+  },
+  "execution": {
+    "concurrent_gpu_jobs": 1,
+    "hyperparameter_search": false,
+    "early_stopping": false,
+    "timeout_seconds_per_fit_predict": 600,
+    "on_failure": "record_status_and_error_do_not_silently_change_settings",
+    "timing": "preprocess_fit_transform_fit_and_one_predict_proba_call_separately",
+    "cuda_synchronize_before_after_timing": true,
+    "exclude_download_and_initial_cuda_warmup_from_timing": true,
+    "time_comparison_scope": "observed_end_to_end_on_this_machine_not_hardware_neutral",
+    "environment": {
+      "TABPFN_DISABLE_TELEMETRY": "1"
+    }
+  },
+  "results": {
+    "file": "results/raw_results.csv",
+    "unique_key": [
+      "protocol_version",
+      "experiment",
+      "openml_id",
+      "split_seed",
+      "mask_seed",
+      "model_seed",
+      "train_missing_rate",
+      "test_missing_rate",
+      "config_id"
+    ],
+    "required_columns": [
+      "protocol_version",
+      "config_sha256",
+      "experiment",
+      "openml_id",
+      "data_sha256",
+      "split_seed",
+      "mask_seed",
+      "model_seed",
+      "train_missing_rate",
+      "test_missing_rate",
+      "realized_train_missing_rate",
+      "realized_test_missing_rate",
+      "config_id",
+      "balanced_accuracy",
+      "macro_f1",
+      "accuracy",
+      "roc_auc",
+      "preprocess_seconds",
+      "fit_seconds",
+      "predict_seconds",
+      "status",
+      "error_type",
+      "error_message"
+    ]
+  },
+  "shift_experiment": {
+    "stage": "after_main_experiment",
+    "dataset_ids": [
+      1510,
+      54,
+      1049
+    ],
+    "train_missing_rate": 0.1,
+    "test_missing_rates": [
+      0.1,
+      0.3,
+      0.5
+    ],
+    "reuse_main_splits_and_uniform_matrices": true,
+    "reuse_main_10_percent_matched_condition": true,
+    "fit_once_per_dataset_seed_config": true
+  },
+  "runtime": {
+    "platform": "Linux HPC container",
+    "python": "3.12.5",
+    "allocated_cpu_cores": 4,
+    "gpu": "NVIDIA A800 MIG approximately 20 GiB",
+    "amendment": "Before model evaluation, cap tree-model threads at allocated CPU quota; other model and data settings unchanged."
+  }
+}

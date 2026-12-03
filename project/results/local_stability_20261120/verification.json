@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "cases": 20,
+  "rows": 50,
+  "new_model_calls": 48,
+  "reused_cases": 4,
+  "source_hashes_verified": true,
+  "all_metrics_recomputed": true,
+  "thresholds_and_ensembles_verified": true,
+  "split_indices_verified": true
+}

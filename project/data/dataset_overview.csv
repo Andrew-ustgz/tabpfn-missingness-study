@@ -1,0 +1,13 @@
+openml_id,dataset,role,n_samples,n_features,n_classes,target,openml_version,source_license_field,reference_url,source_url,raw_sha256
+1510,wdbc,benchmark,569,30,2,Class,1,Public,https://www.openml.org/d/1510,https://openml.org/data/v1/download/1592318/wdbc.arff,e850cb4cc32dacf29d3fa639d0029cb45582d4838a62322e7b3fbac1b8452f1d
+59,ionosphere,benchmark,351,34,2,class,1,Public,https://www.openml.org/d/59,https://openml.org/data/v1/download/59/ionosphere.arff,bcbf8c656fe9a44a87df76003b9b2b6b36bfc52c01f0e316014cebbce9ccb701
+40,sonar,benchmark,208,60,2,Class,1,Public,https://www.openml.org/d/40,https://openml.org/data/v1/download/40/sonar.arff,bfd26fdabb55f092db0ad81642bd171b511b1cd48e3179a1c2262fb5dc87b944
+54,vehicle,benchmark,846,18,4,Class,1,Public,https://www.openml.org/d/54,https://openml.org/data/v1/download/54/vehicle.arff,727ab4eb1bf76c0f01adccea696a07c690b5f1e25e15b3defc68c015360edf36
+36,segment,benchmark,2310,19,7,class,1,Public,https://www.openml.org/d/36,https://openml.org/data/v1/download/36/segment.arff,f54038600f6b8ab6cb6edf58887ba98c891781250b4140f5edeb74296e466854
+182,satimage,benchmark,6430,36,6,class,1,Public,https://www.openml.org/d/182,https://openml.org/data/v1/download/3619/satimage.arff,85a02ca850ecd8a005f746fa4d4dfe543250d8da51ef90590ba9db0f31546850
+1049,pc4,benchmark,1458,37,2,c,1,Public,https://www.openml.org/d/1049,https://openml.org/data/v1/download/53932/pc4.arff,a257bbf9d05df9b6a12675e5a74da2b138c59591f24bc3866c68f8abc67624c1
+1494,qsar-biodeg,benchmark,1055,41,2,Class,1,Public,https://www.openml.org/d/1494,https://openml.org/data/v1/download/1592286/qsar-biodeg.arff,959bdf9d436405525d63b01c85d8d5f6f9d5f8ff90f9b1d163ef8b5d7255722c
+1464,blood-transfusion-service-center,additional_validation,748,4,2,Class,1,Public,https://www.openml.org/d/1464,https://openml.org/data/v1/download/1586225/blood-transfusion-service-center.arff,ee1304cac4a650ac31afe7395a100536a165f935bbe718a4643757c1a842316a
+1467,climate-model-simulation-crashes,additional_validation,540,18,2,Class,1,Public,https://www.openml.org/d/1467,https://openml.org/data/v1/download/1586232/climate-model-simulation-crashes.arff,5ef9a18e944c31014ac559c9256f95013641c2a20c6bd7a9a1d6167f3a1fab5a
+1462,banknote-authentication,additional_validation,1372,4,2,Class,1,Public,https://www.openml.org/d/1462,https://openml.org/data/v1/download/1586223/banknote-authentication.arff,ba23e986caffafbdce29c651278bb0455cdae5c2274e86afe4716c47a4fb278d
+60,waveform-5000,additional_validation,5000,40,3,class,1,Public,https://www.openml.org/d/60,https://openml.org/data/v1/download/60/waveform-5000.arff,ea857b7e905331181e43f56af95b3d512d08d0b03a65d2af48cb4dbdda2334a3

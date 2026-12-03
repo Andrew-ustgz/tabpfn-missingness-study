@@ -1,0 +1,17 @@
+{
+  "raw_sha256": "825b1ecf0ab28c47bd20c4907c3ac5a8bd6c8ab47fa1ea518c08899657424626",
+  "config_sha256": "ad997bf568a2c44f229a0b8ff34921dabeca2e40bd53dc5374c754b56bc5a74d",
+  "source_tabpfn_rows": 480,
+  "paired_rows": 480,
+  "dataset_summary_rows": 96,
+  "overall_summary_rows": 12,
+  "matching_metadata_verified": true,
+  "source_unchanged": true,
+  "additional_model_fits": 0,
+  "analysis_python": "3.12.5 (tags/v3.12.5:ff3bc82, Aug  6 2024, 20:45:27) [MSC v.1940 64 bit (AMD64)]",
+  "analysis_matplotlib": "3.10.1",
+  "analysis_numpy": "2.4.6",
+  "analysis_script_sha256": "ddeece249edbb78efeb72a86bc5255a1e2a62d70e2d11edeab71df01121c1276",
+  "independent_paired_arithmetic_verified": true,
+  "figure_png_pdf_present": true
+}

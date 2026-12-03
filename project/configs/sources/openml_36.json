@@ -1,0 +1,43 @@
+{
+  "data_set_description": {
+    "id": "36",
+    "name": "segment",
+    "version": "1",
+    "description": "**Author**: University of Massachusetts Vision Group, Carla Brodley  \n**Source**: [UCI](http://archive.ics.uci.edu/ml/datasets/image+segmentation) - 1990  \n**Please cite**: [UCI](http://archive.ics.uci.edu/ml/citation_policy.html)  \n\n**Image Segmentation Data Set**\nThe instances were drawn randomly from a database of 7 outdoor images. The images were hand-segmented to create a classification for every pixel. Each instance is a 3x3 region.\n \n### Attribute Information  \n\n1.  region-centroid-col:  the column of the center pixel of the region.\n2.  region-centroid-row:  the row of the center pixel of the region.\n3.  region-pixel-count:  the number of pixels in a region = 9.\n4.  short-line-density-5:  the results of a line extractoin algorithm that \n          counts how many lines of length 5 (any orientation) with\n          low contrast, less than or equal to 5, go through the region.\n5.  short-line-density-2:  same as short-line-density-5 but counts lines\n          of high contrast, greater than 5.\n6.  vedge-mean:  measure the contrast of horizontally\n          adjacent pixels in the region.  There are 6, the mean and \n          standard deviation are given.  This attribute is used as\n         a vertical edge detector.\n7.  vegde-sd:  (see 6)\n8.  hedge-mean:  measures the contrast of vertically adjacent\n           pixels. Used for horizontal line detection. \n9.  hedge-sd: (see 8).\n10. intensity-mean:  the average over the region of (R + G + B)/3\n11. rawred-mean: the average over the region of the R value.\n12. rawblue-mean: the average over the region of the B value.\n13. rawgreen-mean: the average over the region of the G value.\n14. exred-mean: measure the excess red:  (2R - (G + B))\n15. exblue-mean: measure the excess blue:  (2B - (G + R))\n16. exgreen-mean: measure the excess green:  (2G - (R + B))\n17. value-mean:  3-d nonlinear transformation\n          of RGB. (Algorithm can be found in Foley and VanDam, Fundamentals\n          of Interactive Computer Graphics)\n18. saturatoin-mean:  (see 17)\n19. hue-mean:  (see 17)",
+    "description_version": "1",
+    "format": "ARFF",
+    "creator": "Carla Brodley",
+    "collection_date": "1990-11-01",
+    "upload_date": "2014-04-06T23:22:10",
+    "language": "English",
+    "licence": "Public",
+    "url": "https://openml.org/data/v1/download/36/segment.arff",
+    "parquet_url": "https://data.openml.org/datasets/0000/0036/dataset_36.pq",
+    "file_id": "36",
+    "default_target_attribute": "class",
+    "version_label": "1",
+    "citation": "https://archive.ics.uci.edu/ml/citation_policy.html",
+    "tag": [
+      "Computer Vision",
+      "Image Analysis",
+      "OpenML100",
+      "study_1",
+      "study_123",
+      "study_14",
+      "study_34",
+      "study_37",
+      "study_41",
+      "study_50",
+      "study_52",
+      "study_7",
+      "study_70",
+      "study_76",
+      "uci"
+    ],
+    "visibility": "public",
+    "original_data_url": "https://archive.ics.uci.edu/ml/datasets/image+segmentation",
+    "status": "active",
+    "processing_date": "2020-11-20 18:43:44",
+    "md5_checksum": "037621812203bfd85c8dab1d7f16ebc6"
+  }
+}

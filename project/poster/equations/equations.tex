@@ -1,0 +1,14 @@
+% tabpfn
+\[p_c=q_\theta(y_*=c\mid x_*,D_{\mathrm{train}}),\quad \hat y_*=\arg\max_c p_c\]
+
+% balanced_accuracy
+\[\mathrm{BA}=\frac{1}{K}\sum_{k=1}^{K}\frac{\mathrm{TP}_k}{\mathrm{TP}_k+\mathrm{FN}_k}\]
+
+% threshold
+\[t^*=\arg\max_{t\in\mathcal{T}}\mathrm{BA}_{\mathrm{val}}(t),\quad \hat y_*=\mathbf{1}[p_1\geq t^*]\]
+
+% context
+\[\bar p_c=\frac{1}{3}\sum_{b=0}^{2}q_\theta(y_*=c\mid x_*,D_{\mathrm{train}}^{(b)})\]
+
+% preprocessing
+\[a^*=\arg\max_{a\in\mathcal{A}}\mathrm{BA}_{\mathrm{val}}(a)\]

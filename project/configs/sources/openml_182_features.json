@@ -1,0 +1,347 @@
+{
+  "data_features": {
+    "feature": [
+      {
+        "index": "0",
+        "name": "Aattr",
+        "data_type": "numeric",
+        "is_target": "false",
+        "is_ignore": "false",
+        "is_row_identifier": "false",
+        "number_of_missing_values": "0"
+      },
+      {
+        "index": "1",
+        "name": "Battr",
+        "data_type": "numeric",
+        "is_target": "false",
+        "is_ignore": "false",
+        "is_row_identifier": "false",
+        "number_of_missing_values": "0"
+      },
+      {
+        "index": "2",
+        "name": "Cattr",
+        "data_type": "numeric",
+        "is_target": "false",
+        "is_ignore": "false",
+        "is_row_identifier": "false",
+        "number_of_missing_values": "0"
+      },
+      {
+        "index": "3",
+        "name": "Dattr",
+        "data_type": "numeric",
+        "is_target": "false",
+        "is_ignore": "false",
+        "is_row_identifier": "false",
+        "number_of_missing_values": "0"
+      },
+      {
+        "index": "4",
+        "name": "Eattr",
+        "data_type": "numeric",
+        "is_target": "false",
+        "is_ignore": "false",
+        "is_row_identifier": "false",
+        "number_of_missing_values": "0"
+      },
+      {
+        "index": "5",
+        "name": "Fattr",
+        "data_type": "numeric",
+        "is_target": "false",
+        "is_ignore": "false",
+        "is_row_identifier": "false",
+        "number_of_missing_values": "0"
+      },
+      {
+        "index": "6",
+        "name": "A1attr",
+        "data_type": "numeric",
+        "is_target": "false",
+        "is_ignore": "false",
+        "is_row_identifier": "false",
+        "number_of_missing_values": "0"
+      },
+      {
+        "index": "7",
+        "name": "B2attr",
+        "data_type": "numeric",
+        "is_target": "false",
+        "is_ignore": "false",
+        "is_row_identifier": "false",
+        "number_of_missing_values": "0"
+      },
+      {
+        "index": "8",
+        "name": "C3attr",
+        "data_type": "numeric",
+        "is_target": "false",
+        "is_ignore": "false",
+        "is_row_identifier": "false",
+        "number_of_missing_values": "0"
+      },
+      {
+        "index": "9",
+        "name": "D4attr",
+        "data_type": "numeric",
+        "is_target": "false",
+        "is_ignore": "false",
+        "is_row_identifier": "false",
+        "number_of_missing_values": "0"
+      },
+      {
+        "index": "10",
+        "name": "E5attr",
+        "data_type": "numeric",
+        "is_target": "false",
+        "is_ignore": "false",
+        "is_row_identifier": "false",
+        "number_of_missing_values": "0"
+      },
+      {
+        "index": "11",
+        "name": "F6attr",
+        "data_type": "numeric",
+        "is_target": "false",
+        "is_ignore": "false",
+        "is_row_identifier": "false",
+        "number_of_missing_values": "0"
+      },
+      {
+        "index": "12",
+        "name": "A7attr",
+        "data_type": "numeric",
+        "is_target": "false",
+        "is_ignore": "false",
+        "is_row_identifier": "false",
+        "number_of_missing_values": "0"
+      },
+      {
+        "index": "13",
+        "name": "B8attr",
+        "data_type": "numeric",
+        "is_target": "false",
+        "is_ignore": "false",
+        "is_row_identifier": "false",
+        "number_of_missing_values": "0"
+      },
+      {
+        "index": "14",
+        "name": "C9attr",
+        "data_type": "numeric",
+        "is_target": "false",
+        "is_ignore": "false",
+        "is_row_identifier": "false",
+        "number_of_missing_values": "0"
+      },
+      {
+        "index": "15",
+        "name": "D10attr",
+        "data_type": "numeric",
+        "is_target": "false",
+        "is_ignore": "false",
+        "is_row_identifier": "false",
+        "number_of_missing_values": "0"
+      },
+      {
+        "index": "16",
+        "name": "E11attr",
+        "data_type": "numeric",
+        "is_target": "false",
+        "is_ignore": "false",
+        "is_row_identifier": "false",
+        "number_of_missing_values": "0"
+      },
+      {
+        "index": "17",
+        "name": "F12attr",
+        "data_type": "numeric",
+        "is_target": "false",
+        "is_ignore": "false",
+        "is_row_identifier": "false",
+        "number_of_missing_values": "0"
+      },
+      {
+        "index": "18",
+        "name": "A13attr",
+        "data_type": "numeric",
+        "is_target": "false",
+        "is_ignore": "false",
+        "is_row_identifier": "false",
+        "number_of_missing_values": "0"
+      },
+      {
+        "index": "19",
+        "name": "B14attr",
+        "data_type": "numeric",
+        "is_target": "false",
+        "is_ignore": "false",
+        "is_row_identifier": "false",
+        "number_of_missing_values": "0"
+      },
+      {
+        "index": "20",
+        "name": "C15attr",
+        "data_type": "numeric",
+        "is_target": "false",
+        "is_ignore": "false",
+        "is_row_identifier": "false",
+        "number_of_missing_values": "0"
+      },
+      {
+        "index": "21",
+        "name": "D16attr",
+        "data_type": "numeric",
+        "is_target": "false",
+        "is_ignore": "false",
+        "is_row_identifier": "false",
+        "number_of_missing_values": "0"
+      },
+      {
+        "index": "22",
+        "name": "E17attr",
+        "data_type": "numeric",
+        "is_target": "false",
+        "is_ignore": "false",
+        "is_row_identifier": "false",
+        "number_of_missing_values": "0"
+      },
+      {
+        "index": "23",
+        "name": "F18attr",
+        "data_type": "numeric",
+        "is_target": "false",
+        "is_ignore": "false",
+        "is_row_identifier": "false",
+        "number_of_missing_values": "0"
+      },
+      {
+        "index": "24",
+        "name": "A19attr",
+        "data_type": "numeric",
+        "is_target": "false",
+        "is_ignore": "false",
+        "is_row_identifier": "false",
+        "number_of_missing_values": "0"
+      },
+      {
+        "index": "25",
+        "name": "B20attr",
+        "data_type": "numeric",
+        "is_target": "false",
+        "is_ignore": "false",
+        "is_row_identifier": "false",
+        "number_of_missing_values": "0"
+      },
+      {
+        "index": "26",
+        "name": "C21attr",
+        "data_type": "numeric",
+        "is_target": "false",
+        "is_ignore": "false",
+        "is_row_identifier": "false",
+        "number_of_missing_values": "0"
+      },
+      {
+        "index": "27",
+        "name": "D22attr",
+        "data_type": "numeric",
+        "is_target": "false",
+        "is_ignore": "false",
+        "is_row_identifier": "false",
+        "number_of_missing_values": "0"
+      },
+      {
+        "index": "28",
+        "name": "E23attr",
+        "data_type": "numeric",
+        "is_target": "false",
+        "is_ignore": "false",
+        "is_row_identifier": "false",
+        "number_of_missing_values": "0"
+      },
+      {
+        "index": "29",
+        "name": "F24attr",
+        "data_type": "numeric",
+        "is_target": "false",
+        "is_ignore": "false",
+        "is_row_identifier": "false",
+        "number_of_missing_values": "0"
+      },
+      {
+        "index": "30",
+        "name": "A25attr",
+        "data_type": "numeric",
+        "is_target": "false",
+        "is_ignore": "false",
+        "is_row_identifier": "false",
+        "number_of_missing_values": "0"
+      },
+      {
+        "index": "31",
+        "name": "B26attr",
+        "data_type": "numeric",
+        "is_target": "false",
+        "is_ignore": "false",
+        "is_row_identifier": "false",
+        "number_of_missing_values": "0"
+      },
+      {
+        "index": "32",
+        "name": "C27attr",
+        "data_type": "numeric",
+        "is_target": "false",
+        "is_ignore": "false",
+        "is_row_identifier": "false",
+        "number_of_missing_values": "0"
+      },
+      {
+        "index": "33",
+        "name": "D28attr",
+        "data_type": "numeric",
+        "is_target": "false",
+        "is_ignore": "false",
+        "is_row_identifier": "false",
+        "number_of_missing_values": "0"
+      },
+      {
+        "index": "34",
+        "name": "E29attr",
+        "data_type": "numeric",
+        "is_target": "false",
+        "is_ignore": "false",
+        "is_row_identifier": "false",
+        "number_of_missing_values": "0"
+      },
+      {
+        "index": "35",
+        "name": "F30attr",
+        "data_type": "numeric",
+        "is_target": "false",
+        "is_ignore": "false",
+        "is_row_identifier": "false",
+        "number_of_missing_values": "0"
+      },
+      {
+        "index": "36",
+        "name": "class",
+        "data_type": "nominal",
+        "nominal_value": [
+          "1.",
+          "2.",
+          "3.",
+          "4.",
+          "5.",
+          "7."
+        ],
+        "is_target": "true",
+        "is_ignore": "false",
+        "is_row_identifier": "false",
+        "number_of_missing_values": "0"
+      }
+    ]
+  }
+}

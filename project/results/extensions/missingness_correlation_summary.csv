@@ -1,0 +1,7 @@
+mechanism,missing_rate,driver_missingness_correlation
+mar_like,0.1,0.7876407664663098
+mar_like,0.3,0.9112591267660021
+mar_like,0.5,0.9615022312158704
+mcar_anchor,0.1,-0.008668099773585423
+mcar_anchor,0.3,-0.01167393371990804
+mcar_anchor,0.5,-0.015166076278122598

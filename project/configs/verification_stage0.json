@@ -1,0 +1,76 @@
+{
+  "date": "2026-11-02",
+  "protocol_version": "1.0",
+  "config_sha256": "0140125a5f3426d54259818707c4e8b4dd38b177086527b46af0f84cd8db492c",
+  "datasets": [
+    {
+      "openml_id": 1510,
+      "sha256_verified": true,
+      "shape_verified": true,
+      "class_counts_verified": true,
+      "numeric_finite_verified": true,
+      "missing_values": 0
+    },
+    {
+      "openml_id": 59,
+      "sha256_verified": true,
+      "shape_verified": true,
+      "class_counts_verified": true,
+      "numeric_finite_verified": true,
+      "missing_values": 0
+    },
+    {
+      "openml_id": 40,
+      "sha256_verified": true,
+      "shape_verified": true,
+      "class_counts_verified": true,
+      "numeric_finite_verified": true,
+      "missing_values": 0
+    },
+    {
+      "openml_id": 54,
+      "sha256_verified": true,
+      "shape_verified": true,
+      "class_counts_verified": true,
+      "numeric_finite_verified": true,
+      "missing_values": 0
+    },
+    {
+      "openml_id": 36,
+      "sha256_verified": true,
+      "shape_verified": true,
+      "class_counts_verified": true,
+      "numeric_finite_verified": true,
+      "missing_values": 0
+    },
+    {
+      "openml_id": 182,
+      "sha256_verified": true,
+      "shape_verified": true,
+      "class_counts_verified": true,
+      "numeric_finite_verified": true,
+      "missing_values": 0
+    },
+    {
+      "openml_id": 1049,
+      "sha256_verified": true,
+      "shape_verified": true,
+      "class_counts_verified": true,
+      "numeric_finite_verified": true,
+      "missing_values": 0
+    },
+    {
+      "openml_id": 1494,
+      "sha256_verified": true,
+      "shape_verified": true,
+      "class_counts_verified": true,
+      "numeric_finite_verified": true,
+      "missing_values": 0
+    }
+  ],
+  "checkpoint_sha256_verified": true,
+  "main_fit_evaluations": 800,
+  "development_fit_evaluations": 60,
+  "environment_installed": false,
+  "cuda_inference_verified": false
+}

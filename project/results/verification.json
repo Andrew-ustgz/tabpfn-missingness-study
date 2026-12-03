@@ -1,0 +1,13 @@
+{
+  "protocol_version": "1.1",
+  "config_sha256": "ad997bf568a2c44f229a0b8ff34921dabeca2e40bd53dc5374c754b56bc5a74d",
+  "matrix_verified": true,
+  "successes": 800,
+  "failures": 0,
+  "binary_auc_rows": 500,
+  "multiclass_auc_blank_rows": 300,
+  "summary_groups_verified": 160,
+  "development_successes": 60,
+  "pipeline_exit": 0,
+  "overall_means_and_relative_drops_verified": true
+}

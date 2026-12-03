@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "pages": 14,
+  "all_36_exact_tests_checked": true,
+  "holm_checked": true,
+  "prior_experiment_verifications_passed": true,
+  "text_extraction_passed": true,
+  "all_pages_rendered": true,
+  "visual_review": "Completed: contact-sheet review of all 14 pages and full-size inspection of equations, plots, and statistical tables.",
+  "no_text_outside_page": true,
+  "numbered_equations": 6,
+  "figures": 5,
+  "tables": 7,
+  "references": 12
+}

@@ -1,0 +1,62 @@
+{
+  "job": [
+    54,
+    3,
+    1
+  ],
+  "config_sha256": "ad997bf568a2c44f229a0b8ff34921dabeca2e40bd53dc5374c754b56bc5a74d",
+  "status": "success",
+  "realized_train_missing_rate": 0.10461867192636423,
+  "preprocess_fit_seconds": 0.0034508798271417618,
+  "fit_seconds_once": 0.22294251527637243,
+  "baseline_validation_passed": true,
+  "model_params": {
+    "average_before_softmax": false,
+    "balance_probabilities": false,
+    "categorical_features_indices": null,
+    "device": "cuda",
+    "differentiable_input": false,
+    "fit_mode": "low_memory",
+    "ignore_pretraining_limits": false,
+    "inference_config": null,
+    "inference_precision": "auto",
+    "memory_saving_mode": "auto",
+    "model_path": "models/tabpfn-v2-classifier-finetuned-zk73skhh.ckpt",
+    "n_estimators": 4,
+    "n_jobs": 1,
+    "random_state": 104,
+    "softmax_temperature": 0.9
+  },
+  "evaluations": [
+    {
+      "test_missing_rate": 0.1,
+      "balanced_accuracy": 0.7729707792207793,
+      "macro_f1": 0.7692938781432003,
+      "accuracy": 0.7705882352941177,
+      "roc_auc": null,
+      "realized_test_missing_rate": 0.09640522875816994,
+      "test_transform_seconds": 0.00029076356440782547,
+      "predict_seconds": 1.0311262356117368
+    },
+    {
+      "test_missing_rate": 0.3,
+      "balanced_accuracy": 0.7025432900432901,
+      "macro_f1": 0.7033097735218118,
+      "accuracy": 0.7,
+      "roc_auc": null,
+      "realized_test_missing_rate": 0.3045751633986928,
+      "test_transform_seconds": 0.0002646101638674736,
+      "predict_seconds": 0.21003593504428864
+    },
+    {
+      "test_missing_rate": 0.5,
+      "balanced_accuracy": 0.5438582251082251,
+      "macro_f1": 0.5467706975515912,
+      "accuracy": 0.5411764705882353,
+      "roc_auc": null,
+      "realized_test_missing_rate": 0.5016339869281046,
+      "test_transform_seconds": 0.00027234479784965515,
+      "predict_seconds": 0.20634727273136377
+    }
+  ]
+}

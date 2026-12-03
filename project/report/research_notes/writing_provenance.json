@@ -1,0 +1,12 @@
+{
+  "skill": "scientific-writing",
+  "repository": "K-Dense-AI/claude-scientific-writer",
+  "path": ".claude/skills/scientific-writing/SKILL.md",
+  "version": "2.1",
+  "github_blob_sha": "bb4741e7264302bc5cee6cc1a42e521117728b2a",
+  "access_date": "2026-12-03",
+  "application": "Evidence-grounded English drafting, separation of empirical results and interpretation, explicit multiplicity correction, reference checking, provenance and AI-use disclosure.",
+  "installation": "No global skill installation; no remote scripts executed.",
+  "human_verification_status": "Not asserted. Provided as a working draft for author review.",
+  "skill_reference": "Kassis et al. (2026), Scientific Agent Skills: A Library of Procedural Knowledge for Research Agents, arXiv:2609.00065. Metadata checked against the arXiv abstract record, accessed 2026-12-03."
+}

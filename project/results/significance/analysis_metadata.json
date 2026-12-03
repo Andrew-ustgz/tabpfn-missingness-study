@@ -1,0 +1,14 @@
+{
+  "status": "ANALYZED",
+  "source_rows": 960,
+  "tests": 30,
+  "paired_differences": 240,
+  "source_sha256": {
+    "results\\raw_results.csv": "825b1ecf0ab28c47bd20c4907c3ac5a8bd6c8ab47fa1ea518c08899657424626",
+    "results\\extensions\\catboost_raw_results.csv": "da7993dc146926b4e4897e25962e0a762abaef3e466f00463dae53a5dc1e17bb"
+  },
+  "method": "two-sided exact signed-rank sign enumeration; zeros discarded; tied absolute differences assigned average ranks; deltas rounded to 12 decimal places for ranks only",
+  "correction": "Holm within performance(12), relative_degradation(9), preprocessing(9); also Holm across all 30",
+  "scope": "post-hoc exploratory; dataset is analysis unit; five overlapping repeated holdouts averaged within dataset; sign-test p-values are unadjusted sensitivity checks",
+  "fallacy_checks": "11/11 reviewed; selection/generalization, post-hoc multiplicity and causal attribution limits documented in report"
+}

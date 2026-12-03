@@ -1,0 +1,165 @@
+[
+  {
+    "openml_id": 1464,
+    "name": "blood-transfusion-service-center",
+    "version": 1,
+    "target": "Class",
+    "n_samples": 748,
+    "n_features": 4,
+    "n_classes": 2,
+    "class_counts": [
+      570,
+      178
+    ],
+    "labels": [
+      "1",
+      "2"
+    ],
+    "columns": [
+      "V1",
+      "V2",
+      "V3",
+      "V4"
+    ],
+    "excluded_columns": [],
+    "sha256": "ee1304cac4a650ac31afe7395a100536a165f935bbe718a4643757c1a842316a",
+    "source_url": "https://openml.org/data/v1/download/1586225/blood-transfusion-service-center.arff",
+    "reference_url": "https://www.openml.org/d/1464"
+  },
+  {
+    "openml_id": 1467,
+    "name": "climate-model-simulation-crashes",
+    "version": 1,
+    "target": "Class",
+    "n_samples": 540,
+    "n_features": 18,
+    "n_classes": 2,
+    "class_counts": [
+      46,
+      494
+    ],
+    "labels": [
+      "1",
+      "2"
+    ],
+    "columns": [
+      "V3",
+      "V4",
+      "V5",
+      "V6",
+      "V7",
+      "V8",
+      "V9",
+      "V10",
+      "V11",
+      "V12",
+      "V13",
+      "V14",
+      "V15",
+      "V16",
+      "V17",
+      "V18",
+      "V19",
+      "V20"
+    ],
+    "excluded_columns": [
+      "V1",
+      "V2"
+    ],
+    "sha256": "5ef9a18e944c31014ac559c9256f95013641c2a20c6bd7a9a1d6167f3a1fab5a",
+    "source_url": "https://openml.org/data/v1/download/1586232/climate-model-simulation-crashes.arff",
+    "reference_url": "https://www.openml.org/d/1467"
+  },
+  {
+    "openml_id": 1462,
+    "name": "banknote-authentication",
+    "version": 1,
+    "target": "Class",
+    "n_samples": 1372,
+    "n_features": 4,
+    "n_classes": 2,
+    "class_counts": [
+      762,
+      610
+    ],
+    "labels": [
+      "1",
+      "2"
+    ],
+    "columns": [
+      "V1",
+      "V2",
+      "V3",
+      "V4"
+    ],
+    "excluded_columns": [],
+    "sha256": "ba23e986caffafbdce29c651278bb0455cdae5c2274e86afe4716c47a4fb278d",
+    "source_url": "https://openml.org/data/v1/download/1586223/banknote-authentication.arff",
+    "reference_url": "https://www.openml.org/d/1462"
+  },
+  {
+    "openml_id": 60,
+    "name": "waveform-5000",
+    "version": 1,
+    "target": "class",
+    "n_samples": 5000,
+    "n_features": 40,
+    "n_classes": 3,
+    "class_counts": [
+      1692,
+      1653,
+      1655
+    ],
+    "labels": [
+      "0",
+      "1",
+      "2"
+    ],
+    "columns": [
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6",
+      "x7",
+      "x8",
+      "x9",
+      "x10",
+      "x11",
+      "x12",
+      "x13",
+      "x14",
+      "x15",
+      "x16",
+      "x17",
+      "x18",
+      "x19",
+      "x20",
+      "x21",
+      "x22",
+      "x23",
+      "x24",
+      "x25",
+      "x26",
+      "x27",
+      "x28",
+      "x29",
+      "x30",
+      "x31",
+      "x32",
+      "x33",
+      "x34",
+      "x35",
+      "x36",
+      "x37",
+      "x38",
+      "x39",
+      "x40"
+    ],
+    "excluded_columns": [],
+    "sha256": "ea857b7e905331181e43f56af95b3d512d08d0b03a65d2af48cb4dbdda2334a3",
+    "source_url": "https://openml.org/data/v1/download/60/waveform-5000.arff",
+    "reference_url": "https://www.openml.org/d/60"
+  }
+]

@@ -1,0 +1,93 @@
+{
+  "source_sha256": {
+    "results\\external_validation_20261120\\summary.csv": "0ef4d275a781223fe24e61b06eb499e882a8b7537949087397aeea928a9e12f5",
+    "results\\external_validation_20261120\\paired_differences.csv": "1559f647fadf49c3d72d57cdeae584da4caf657010d39afe5c1d44fb4270dbf4",
+    "results\\local_stability_20261120\\summary.csv": "73af26c89def95a92c685a5691ead12d60c21ca71953ce1c22ad75aa3cd0f30f",
+    "results\\significance\\tests.csv": "a9f69c3cdfea14298633fc839ede49dde6bf19f40d2234551623ab716b919945",
+    "results\\local_pilot_20261120\\results.csv": "ec1d3a2e3905a7a1a37608eb19e47faa86a21683b54ba650a0b64b29c26ea6fb"
+  },
+  "new_tests": [
+    {
+      "train_missing_rate": 0.1,
+      "test_missing_rate": 0.5,
+      "method": "threshold_tuned",
+      "reference": "native",
+      "n_datasets": 3,
+      "n_nonzero": 3,
+      "mean_delta_pp": 9.56094211156892,
+      "W": 1.0,
+      "rank_biserial": 0.6666666666666666,
+      "p_exact": 0.5,
+      "p_holm6": 1.0
+    },
+    {
+      "train_missing_rate": 0.1,
+      "test_missing_rate": 0.5,
+      "method": "context_ensemble",
+      "reference": "native",
+      "n_datasets": 4,
+      "n_nonzero": 3,
+      "mean_delta_pp": 0.6419271255470022,
+      "W": 1.0,
+      "rank_biserial": 0.6666666666666666,
+      "p_exact": 0.5,
+      "p_holm6": 1.0
+    },
+    {
+      "train_missing_rate": 0.1,
+      "test_missing_rate": 0.5,
+      "method": "context_ensemble",
+      "reference": "native_12_estimators",
+      "n_datasets": 4,
+      "n_nonzero": 3,
+      "mean_delta_pp": 0.8219399301135982,
+      "W": 0.0,
+      "rank_biserial": 1.0,
+      "p_exact": 0.25,
+      "p_holm6": 1.0
+    },
+    {
+      "train_missing_rate": 0.5,
+      "test_missing_rate": 0.5,
+      "method": "threshold_tuned",
+      "reference": "native",
+      "n_datasets": 3,
+      "n_nonzero": 3,
+      "mean_delta_pp": 10.587585065837107,
+      "W": 0.0,
+      "rank_biserial": 1.0,
+      "p_exact": 0.25,
+      "p_holm6": 1.0
+    },
+    {
+      "train_missing_rate": 0.5,
+      "test_missing_rate": 0.5,
+      "method": "context_ensemble",
+      "reference": "native",
+      "n_datasets": 4,
+      "n_nonzero": 3,
+      "mean_delta_pp": -0.07486718834043948,
+      "W": 2.0,
+      "rank_biserial": -0.3333333333333333,
+      "p_exact": 0.75,
+      "p_holm6": 1.0
+    },
+    {
+      "train_missing_rate": 0.5,
+      "test_missing_rate": 0.5,
+      "method": "context_ensemble",
+      "reference": "native_12_estimators",
+      "n_datasets": 4,
+      "n_nonzero": 2,
+      "mean_delta_pp": -0.30146694869771673,
+      "W": 0,
+      "rank_biserial": -1.0,
+      "p_exact": 0.5,
+      "p_holm6": 1.0
+    }
+  ],
+  "pdf_pages": 12,
+  "figures": 7,
+  "formula_assets": 5,
+  "date": "2026-11-21"
+}

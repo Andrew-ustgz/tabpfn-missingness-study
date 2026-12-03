@@ -1,0 +1,18 @@
+{
+  "python": "3.12.5 | packaged by Anaconda, Inc. | (main, Sep 12 2024, 18:27:27) [GCC 11.2.0]",
+  "packages": {
+    "torch": "2.5.1+cu124",
+    "tabpfn": "2.2.1",
+    "scikit-learn": "1.6.1",
+    "xgboost": "2.1.4",
+    "numpy": "2.1.3",
+    "scipy": "1.15.3",
+    "pandas": "2.2.3"
+  },
+  "gpu": "NVIDIA A800-SXM4-80GB MIG 2g.20gb",
+  "host": "40fd909a1a28",
+  "config_sha256": "ad997bf568a2c44f229a0b8ff34921dabeca2e40bd53dc5374c754b56bc5a74d",
+  "main_raw_sha256": "825b1ecf0ab28c47bd20c4907c3ac5a8bd6c8ab47fa1ea518c08899657424626",
+  "runner_sha256": "8277f7d3cedf3e805c8bcff81a9e977c728b32d433a162bb94cfecf736e4d3ef",
+  "self_check": "passed"
+}

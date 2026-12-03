@@ -1,0 +1,434 @@
+{
+  "data_qualities": {
+    "quality": [
+      {
+        "name": "AutoCorrelation",
+        "value": "0.9951690821256038"
+      },
+      {
+        "name": "CfsSubsetEval_DecisionStumpAUC",
+        "value": "0.6522243893377914"
+      },
+      {
+        "name": "CfsSubsetEval_DecisionStumpErrRate",
+        "value": "0.3701923076923077"
+      },
+      {
+        "name": "CfsSubsetEval_DecisionStumpKappa",
+        "value": "0.25769373377827204"
+      },
+      {
+        "name": "CfsSubsetEval_NaiveBayesAUC",
+        "value": "0.6522243893377914"
+      },
+      {
+        "name": "CfsSubsetEval_NaiveBayesErrRate",
+        "value": "0.3701923076923077"
+      },
+      {
+        "name": "CfsSubsetEval_NaiveBayesKappa",
+        "value": "0.25769373377827204"
+      },
+      {
+        "name": "CfsSubsetEval_kNN1NAUC",
+        "value": "0.6522243893377914"
+      },
+      {
+        "name": "CfsSubsetEval_kNN1NErrRate",
+        "value": "0.3701923076923077"
+      },
+      {
+        "name": "CfsSubsetEval_kNN1NKappa",
+        "value": "0.25769373377827204"
+      },
+      {
+        "name": "ClassEntropy",
+        "value": "0.9967295890208367"
+      },
+      {
+        "name": "DecisionStumpAUC",
+        "value": "0.6475805702609827"
+      },
+      {
+        "name": "DecisionStumpErrRate",
+        "value": "0.33653846153846156"
+      },
+      {
+        "name": "DecisionStumpKappa",
+        "value": "0.3131427493159732"
+      },
+      {
+        "name": "Dimensionality",
+        "value": "0.2932692307692308"
+      },
+      {
+        "name": "EquivalentNumberOfAtts",
+        "value": []
+      },
+      {
+        "name": "J48.00001.AUC",
+        "value": "0.7044673539518901"
+      },
+      {
+        "name": "J48.00001.ErrRate",
+        "value": "0.3317307692307692"
+      },
+      {
+        "name": "J48.00001.Kappa",
+        "value": "0.3348164627363736"
+      },
+      {
+        "name": "J48.0001.AUC",
+        "value": "0.7044673539518901"
+      },
+      {
+        "name": "J48.0001.ErrRate",
+        "value": "0.3317307692307692"
+      },
+      {
+        "name": "J48.0001.Kappa",
+        "value": "0.3348164627363736"
+      },
+      {
+        "name": "J48.001.AUC",
+        "value": "0.7044673539518901"
+      },
+      {
+        "name": "J48.001.ErrRate",
+        "value": "0.3317307692307692"
+      },
+      {
+        "name": "J48.001.Kappa",
+        "value": "0.3348164627363736"
+      },
+      {
+        "name": "MajorityClassPercentage",
+        "value": "53.36538461538461"
+      },
+      {
+        "name": "MajorityClassSize",
+        "value": "111.0"
+      },
+      {
+        "name": "MaxAttributeEntropy",
+        "value": []
+      },
+      {
+        "name": "MaxKurtosisOfNumericAtts",
+        "value": "20.736120722569748"
+      },
+      {
+        "name": "MaxMeansOfNumericAtts",
+        "value": "0.7021548076923078"
+      },
+      {
+        "name": "MaxMutualInformation",
+        "value": []
+      },
+      {
+        "name": "MaxNominalAttDistinctValues",
+        "value": "2.0"
+      },
+      {
+        "name": "MaxSkewnessOfNumericAtts",
+        "value": "3.401697437059141"
+      },
+      {
+        "name": "MaxStdDevOfNumericAtts",
+        "value": "0.2641209697484474"
+      },
+      {
+        "name": "MeanAttributeEntropy",
+        "value": []
+      },
+      {
+        "name": "MeanKurtosisOfNumericAtts",
+        "value": "2.2767766937181766"
+      },
+      {
+        "name": "MeanMeansOfNumericAtts",
+        "value": "0.28132129006410256"
+      },
+      {
+        "name": "MeanMutualInformation",
+        "value": []
+      },
+      {
+        "name": "MeanNoiseToSignalRatio",
+        "value": []
+      },
+      {
+        "name": "MeanNominalAttDistinctValues",
+        "value": "2.0"
+      },
+      {
+        "name": "MeanSkewnessOfNumericAtts",
+        "value": "0.9672196487827535"
+      },
+      {
+        "name": "MeanStdDevOfNumericAtts",
+        "value": "0.14223782700500703"
+      },
+      {
+        "name": "MinAttributeEntropy",
+        "value": []
+      },
+      {
+        "name": "MinKurtosisOfNumericAtts",
+        "value": "-1.2101041422784284"
+      },
+      {
+        "name": "MinMeansOfNumericAtts",
+        "value": "0.006507211538461538"
+      },
+      {
+        "name": "MinMutualInformation",
+        "value": []
+      },
+      {
+        "name": "MinNominalAttDistinctValues",
+        "value": "2.0"
+      },
+      {
+        "name": "MinSkewnessOfNumericAtts",
+        "value": "-0.7889086971703942"
+      },
+      {
+        "name": "MinStdDevOfNumericAtts",
+        "value": "0.005031043332931773"
+      },
+      {
+        "name": "MinorityClassPercentage",
+        "value": "46.63461538461539"
+      },
+      {
+        "name": "MinorityClassSize",
+        "value": "97.0"
+      },
+      {
+        "name": "NaiveBayesAUC",
+        "value": "0.794235502354059"
+      },
+      {
+        "name": "NaiveBayesErrRate",
+        "value": "0.3269230769230769"
+      },
+      {
+        "name": "NaiveBayesKappa",
+        "value": "0.35574382800400844"
+      },
+      {
+        "name": "NumberOfBinaryFeatures",
+        "value": "1.0"
+      },
+      {
+        "name": "NumberOfClasses",
+        "value": "2.0"
+      },
+      {
+        "name": "NumberOfFeatures",
+        "value": "61.0"
+      },
+      {
+        "name": "NumberOfInstances",
+        "value": "208.0"
+      },
+      {
+        "name": "NumberOfInstancesWithMissingValues",
+        "value": "0.0"
+      },
+      {
+        "name": "NumberOfMissingValues",
+        "value": "0.0"
+      },
+      {
+        "name": "NumberOfNumericFeatures",
+        "value": "60.0"
+      },
+      {
+        "name": "NumberOfSymbolicFeatures",
+        "value": "1.0"
+      },
+      {
+        "name": "PercentageOfBinaryFeatures",
+        "value": "1.639344262295082"
+      },
+      {
+        "name": "PercentageOfInstancesWithMissingValues",
+        "value": "0.0"
+      },
+      {
+        "name": "PercentageOfMissingValues",
+        "value": "0.0"
+      },
+      {
+        "name": "PercentageOfNumericFeatures",
+        "value": "98.36065573770492"
+      },
+      {
+        "name": "PercentageOfSymbolicFeatures",
+        "value": "1.639344262295082"
+      },
+      {
+        "name": "Quartile1AttributeEntropy",
+        "value": []
+      },
+      {
+        "name": "Quartile1KurtosisOfNumericAtts",
+        "value": "-0.5521213907707502"
+      },
+      {
+        "name": "Quartile1MeansOfNumericAtts",
+        "value": "0.05241971153846155"
+      },
+      {
+        "name": "Quartile1MutualInformation",
+        "value": []
+      },
+      {
+        "name": "Quartile1SkewnessOfNumericAtts",
+        "value": "0.44935906077403515"
+      },
+      {
+        "name": "Quartile1StdDevOfNumericAtts",
+        "value": "0.04045307488207912"
+      },
+      {
+        "name": "Quartile2AttributeEntropy",
+        "value": []
+      },
+      {
+        "name": "Quartile2KurtosisOfNumericAtts",
+        "value": "0.8485342782176606"
+      },
+      {
+        "name": "Quartile2MeansOfNumericAtts",
+        "value": "0.26176322115384615"
+      },
+      {
+        "name": "Quartile2MutualInformation",
+        "value": []
+      },
+      {
+        "name": "Quartile2SkewnessOfNumericAtts",
+        "value": "0.9400686379052963"
+      },
+      {
+        "name": "Quartile2StdDevOfNumericAtts",
+        "value": "0.14629528141828102"
+      },
+      {
+        "name": "Quartile3AttributeEntropy",
+        "value": []
+      },
+      {
+        "name": "Quartile3KurtosisOfNumericAtts",
+        "value": "3.6070237160388183"
+      },
+      {
+        "name": "Quartile3MeansOfNumericAtts",
+        "value": "0.4335852163461538"
+      },
+      {
+        "name": "Quartile3MutualInformation",
+        "value": []
+      },
+      {
+        "name": "Quartile3SkewnessOfNumericAtts",
+        "value": "1.693278214028962"
+      },
+      {
+        "name": "Quartile3StdDevOfNumericAtts",
+        "value": "0.23721805609182484"
+      },
+      {
+        "name": "REPTreeDepth1AUC",
+        "value": "0.7138014302962756"
+      },
+      {
+        "name": "REPTreeDepth1ErrRate",
+        "value": "0.28846153846153844"
+      },
+      {
+        "name": "REPTreeDepth1Kappa",
+        "value": "0.4104865375531413"
+      },
+      {
+        "name": "REPTreeDepth2AUC",
+        "value": "0.7138014302962756"
+      },
+      {
+        "name": "REPTreeDepth2ErrRate",
+        "value": "0.28846153846153844"
+      },
+      {
+        "name": "REPTreeDepth2Kappa",
+        "value": "0.4104865375531413"
+      },
+      {
+        "name": "REPTreeDepth3AUC",
+        "value": "0.7138014302962756"
+      },
+      {
+        "name": "REPTreeDepth3ErrRate",
+        "value": "0.28846153846153844"
+      },
+      {
+        "name": "REPTreeDepth3Kappa",
+        "value": "0.4104865375531413"
+      },
+      {
+        "name": "RandomTreeDepth1AUC",
+        "value": "0.6960620414228662"
+      },
+      {
+        "name": "RandomTreeDepth1ErrRate",
+        "value": "0.30288461538461536"
+      },
+      {
+        "name": "RandomTreeDepth1Kappa",
+        "value": "0.391869315017635"
+      },
+      {
+        "name": "RandomTreeDepth2AUC",
+        "value": "0.6960620414228662"
+      },
+      {
+        "name": "RandomTreeDepth2ErrRate",
+        "value": "0.30288461538461536"
+      },
+      {
+        "name": "RandomTreeDepth2Kappa",
+        "value": "0.391869315017635"
+      },
+      {
+        "name": "RandomTreeDepth3AUC",
+        "value": "0.6960620414228662"
+      },
+      {
+        "name": "RandomTreeDepth3ErrRate",
+        "value": "0.30288461538461536"
+      },
+      {
+        "name": "RandomTreeDepth3Kappa",
+        "value": "0.391869315017635"
+      },
+      {
+        "name": "StdvNominalAttDistinctValues",
+        "value": "0.0"
+      },
+      {
+        "name": "kNN1NAUC",
+        "value": "0.829989783598031"
+      },
+      {
+        "name": "kNN1NErrRate",
+        "value": "0.16826923076923078"
+      },
+      {
+        "name": "kNN1NKappa",
+        "value": "0.6612693095105157"
+      }
+    ]
+  }
+}

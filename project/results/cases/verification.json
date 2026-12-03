@@ -1,0 +1,42 @@
+{
+  "source_hashes": {
+    "results\\raw_results.csv": "825b1ecf0ab28c47bd20c4907c3ac5a8bd6c8ab47fa1ea518c08899657424626",
+    "results\\shift\\raw_results.csv": "e2e1a30c1796a09db0f13460663f365f81cff32f3738ded934b17b2e9d1ca511",
+    "configs\\datasets.csv": "857edd961479c9635f7c4acbf74abb690f9b08788d2337aca72257b429a801c9"
+  },
+  "source_records": {
+    "main": 800,
+    "shift": 225
+  },
+  "selection": {
+    "strong_relative_case": 40,
+    "weak_relative_case": 1049,
+    "largest_gap_shrinkage_case": 54,
+    "selection_basis": "Post-hoc descriptive selection on all eight datasets; primary rate 50%; comparator fixed by five-split mean, not per-split oracle."
+  },
+  "pc4_reconstructed_rows": 100,
+  "pc4_supports": [
+    36,
+    256
+  ],
+  "confusion_integer_and_macro_f1_checks": true,
+  "additional_model_fits": 0,
+  "sources_unchanged": true,
+  "statistical_checks_coverage": "11/11",
+  "statistical_checks": {
+    "simpson_paradox": "Full per-dataset results retained; no pooled effect used as a universal claim.",
+    "ecological_fallacy": "No individual prediction inferred from cross-dataset performance associations.",
+    "berkson_selection": "Post-hoc illustrative selection explicitly documented; benchmark membership unchanged.",
+    "collider_bias": "No observational adjustment model fitted.",
+    "base_rate_neglect": "pc4 class supports, class recalls, accuracy and balanced accuracy jointly reported.",
+    "regression_to_mean": "No claim of improvement based on selecting an extreme dataset and rerunning it.",
+    "survivorship_bias": "All 800 main and 225 shift records successful and retained in sources.",
+    "look_elsewhere": "No significance testing; all eight dataset rankings displayed.",
+    "forking_paths": "Deterministic descriptive selection recorded in selection.json.",
+    "correlation_causation": "No causal attribution to sample size, dimensionality or imbalance.",
+    "reverse_causality": "No cross-dataset causal direction asserted."
+  },
+  "independent_eight_dataset_ranking_verified": true,
+  "independent_100_confusion_matrices_verified": true,
+  "independent_45_metric_groups_verified": true
+}

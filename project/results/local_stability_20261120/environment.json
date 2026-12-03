@@ -1,0 +1,28 @@
+{
+  "python": "3.12.5 (tags/v3.12.5:ff3bc82, Aug  6 2024, 20:45:27) [MSC v.1940 64 bit (AMD64)]",
+  "executable": "D:\\LEGION\\Documents\\7. 2026 autumn\\Data Mining\\project\\.local_gpu_venv\\Scripts\\python.exe",
+  "packages": {
+    "torch": "2.5.1+cu124",
+    "tabpfn": "2.2.1",
+    "numpy": "2.1.3",
+    "scikit-learn": "1.6.1",
+    "scipy": "1.15.3"
+  },
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "cuda": "12.4",
+  "checkpoint_sha256": "cf8c519c01eaf1613ee91239006d57b1c806ff5f23ac1aeb1315ba1015210e49",
+  "source_hashes": {
+    "run_local_stability.py": "11714cfe5eed3a235a01ae18fce0af2d90ce7e97f28cd6285ec514ac722f2df4",
+    "run_local_improvements.py": "e9494d5e517cf133ff4d43c2d423768a5ac8027c6977ed9e2b7ea45a82687af0",
+    "run_experiments.py": "be401e704f74c4a00018b77f1e17eec79f8395988d3d0b1890dbf134fe5fe55a",
+    "本机稳定性验证协议.md": "7b215fd1e9baa19325d11fbfcabfcf109399fb373b6835b0f3c596f5345b9add",
+    "experiment.json": "ad997bf568a2c44f229a0b8ff34921dabeca2e40bd53dc5374c754b56bc5a74d"
+  },
+  "split_seeds": [
+    11,
+    22,
+    33,
+    44,
+    55
+  ]
+}

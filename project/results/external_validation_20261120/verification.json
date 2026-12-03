@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "cases": 40,
+  "rows": 150,
+  "calls": 190,
+  "datasets": 4,
+  "source_hashes_verified": true,
+  "new_datasets_confirmed": true,
+  "all_probabilities_and_metrics_verified": true,
+  "thresholds_and_splits_verified": true
+}

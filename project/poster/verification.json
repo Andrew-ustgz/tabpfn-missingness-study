@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "pages": 12,
+  "figure_sets": 7,
+  "formula_sets": 5,
+  "benchmark_tests": 30,
+  "external_tests": 6,
+  "visual_qa": "all pages inspected via contact sheet; figures 03/04/07 and statistics page checked at readable resolution",
+  "image_references_verified": true,
+  "source_hashes_verified": true
+}

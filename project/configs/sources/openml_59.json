@@ -1,0 +1,43 @@
+{
+  "data_set_description": {
+    "id": "59",
+    "name": "ionosphere",
+    "version": "1",
+    "description": "**Author**: Space Physics Group, Applied Physics Laboratory, Johns Hopkins University. Donated by Vince Sigillito.  \n**Source**: [UCI Machine Learning Repository](https://archive.ics.uci.edu/ml/datasets/ionosphere)  \n**Please cite**: [UCI](https://archive.ics.uci.edu/ml/citation_policy.html) \n\n**Johns Hopkins University Ionosphere database**  \nThis radar data was collected by a system in Goose Bay, Labrador.  This system consists of a phased array of 16 high-frequency antennas with a total transmitted power on the order of 6.4 kilowatts.  See the paper for more details.  \n\n### Attribute information\nReceived signals were processed using an autocorrelation function whose arguments are the time of a pulse and the pulse number.  There were 17 pulse numbers for the Goose Bay system.  Instances in this database are described by 2 attributes per pulse number, corresponding to the complex values returned by the function resulting from the complex electromagnetic signal.\n\nThe targets were free electrons in the ionosphere.  \"Good\" (g) radar returns are those showing evidence of some type of structure in the ionosphere.  \"Bad\" (b) returns are those that do not; their signals pass through the ionosphere.  \n\n### Relevant papers  \nSigillito, V. G., Wing, S. P., Hutton, L. V., & Baker, K. B. (1989). Classification of radar returns from the ionosphere using neural networks. Johns Hopkins APL Technical Digest, 10, 262-266.",
+    "description_version": "1",
+    "format": "ARFF",
+    "creator": "Space Physics Group of the Applied Physics Laboratory at Johns Hopkins University",
+    "collection_date": "1989-01-01",
+    "upload_date": "2014-04-06T23:23:29",
+    "language": "English",
+    "licence": "Public",
+    "url": "https://openml.org/data/v1/download/59/ionosphere.arff",
+    "parquet_url": "https://data.openml.org/datasets/0000/0059/dataset_59.pq",
+    "file_id": "59",
+    "default_target_attribute": "class",
+    "version_label": "1",
+    "citation": "https://archive.ics.uci.edu/ml/citation_policy.html",
+    "tag": [
+      "Machine Learning",
+      "mythbusting_1",
+      "study_1",
+      "study_123",
+      "study_15",
+      "study_20",
+      "study_29",
+      "study_30",
+      "study_41",
+      "study_50",
+      "study_52",
+      "study_7",
+      "study_88",
+      "uci"
+    ],
+    "visibility": "public",
+    "original_data_url": "http://archive.ics.uci.edu/ml/datasets/Ionosphere",
+    "paper_url": "https://www.jhuapl.edu/Content/techdigest/pdf/V10-N03/10-03-Sigillito_Class.pdf",
+    "status": "active",
+    "processing_date": "2020-11-20 18:47:31",
+    "md5_checksum": "23dd3c8b5693e2848901fd1a0248ef42"
+  }
+}

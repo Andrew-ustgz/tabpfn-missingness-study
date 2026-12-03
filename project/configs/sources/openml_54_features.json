@@ -1,0 +1,183 @@
+{
+  "data_features": {
+    "feature": [
+      {
+        "index": "0",
+        "name": "COMPACTNESS",
+        "data_type": "numeric",
+        "is_target": "false",
+        "is_ignore": "false",
+        "is_row_identifier": "false",
+        "number_of_missing_values": "0"
+      },
+      {
+        "index": "1",
+        "name": "CIRCULARITY",
+        "data_type": "numeric",
+        "is_target": "false",
+        "is_ignore": "false",
+        "is_row_identifier": "false",
+        "number_of_missing_values": "0"
+      },
+      {
+        "index": "2",
+        "name": "DISTANCE_CIRCULARITY",
+        "data_type": "numeric",
+        "is_target": "false",
+        "is_ignore": "false",
+        "is_row_identifier": "false",
+        "number_of_missing_values": "0"
+      },
+      {
+        "index": "3",
+        "name": "RADIUS_RATIO",
+        "data_type": "numeric",
+        "is_target": "false",
+        "is_ignore": "false",
+        "is_row_identifier": "false",
+        "number_of_missing_values": "0"
+      },
+      {
+        "index": "4",
+        "name": "PR.AXIS_ASPECT_RATIO",
+        "data_type": "numeric",
+        "is_target": "false",
+        "is_ignore": "false",
+        "is_row_identifier": "false",
+        "number_of_missing_values": "0"
+      },
+      {
+        "index": "5",
+        "name": "MAX.LENGTH_ASPECT_RATIO",
+        "data_type": "numeric",
+        "is_target": "false",
+        "is_ignore": "false",
+        "is_row_identifier": "false",
+        "number_of_missing_values": "0"
+      },
+      {
+        "index": "6",
+        "name": "SCATTER_RATIO",
+        "data_type": "numeric",
+        "is_target": "false",
+        "is_ignore": "false",
+        "is_row_identifier": "false",
+        "number_of_missing_values": "0"
+      },
+      {
+        "index": "7",
+        "name": "ELONGATEDNESS",
+        "data_type": "numeric",
+        "is_target": "false",
+        "is_ignore": "false",
+        "is_row_identifier": "false",
+        "number_of_missing_values": "0"
+      },
+      {
+        "index": "8",
+        "name": "PR.AXIS_RECTANGULARITY",
+        "data_type": "numeric",
+        "is_target": "false",
+        "is_ignore": "false",
+        "is_row_identifier": "false",
+        "number_of_missing_values": "0"
+      },
+      {
+        "index": "9",
+        "name": "MAX.LENGTH_RECTANGULARITY",
+        "data_type": "numeric",
+        "is_target": "false",
+        "is_ignore": "false",
+        "is_row_identifier": "false",
+        "number_of_missing_values": "0"
+      },
+      {
+        "index": "10",
+        "name": "SCALED_VARIANCE_MAJOR",
+        "data_type": "numeric",
+        "is_target": "false",
+        "is_ignore": "false",
+        "is_row_identifier": "false",
+        "number_of_missing_values": "0"
+      },
+      {
+        "index": "11",
+        "name": "SCALED_VARIANCE_MINOR",
+        "data_type": "numeric",
+        "is_target": "false",
+        "is_ignore": "false",
+        "is_row_identifier": "false",
+        "number_of_missing_values": "0"
+      },
+      {
+        "index": "12",
+        "name": "SCALED_RADIUS_OF_GYRATION",
+        "data_type": "numeric",
+        "is_target": "false",
+        "is_ignore": "false",
+        "is_row_identifier": "false",
+        "number_of_missing_values": "0"
+      },
+      {
+        "index": "13",
+        "name": "SKEWNESS_ABOUT_MAJOR",
+        "data_type": "numeric",
+        "is_target": "false",
+        "is_ignore": "false",
+        "is_row_identifier": "false",
+        "number_of_missing_values": "0"
+      },
+      {
+        "index": "14",
+        "name": "SKEWNESS_ABOUT_MINOR",
+        "data_type": "numeric",
+        "is_target": "false",
+        "is_ignore": "false",
+        "is_row_identifier": "false",
+        "number_of_missing_values": "0"
+      },
+      {
+        "index": "15",
+        "name": "KURTOSIS_ABOUT_MAJOR",
+        "data_type": "numeric",
+        "is_target": "false",
+        "is_ignore": "false",
+        "is_row_identifier": "false",
+        "number_of_missing_values": "0"
+      },
+      {
+        "index": "16",
+        "name": "KURTOSIS_ABOUT_MINOR",
+        "data_type": "numeric",
+        "is_target": "false",
+        "is_ignore": "false",
+        "is_row_identifier": "false",
+        "number_of_missing_values": "0"
+      },
+      {
+        "index": "17",
+        "name": "HOLLOWS_RATIO",
+        "data_type": "numeric",
+        "is_target": "false",
+        "is_ignore": "false",
+        "is_row_identifier": "false",
+        "number_of_missing_values": "0"
+      },
+      {
+        "index": "18",
+        "name": "Class",
+        "data_type": "nominal",
+        "nominal_value": [
+          "bus",
+          "opel",
+          "saab",
+          "van"
+        ],
+        "is_target": "true",
+        "is_ignore": "false",
+        "is_row_identifier": "false",
+        "number_of_missing_values": "0"
+      }
+    ]
+  }
+}

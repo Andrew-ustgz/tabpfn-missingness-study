@@ -1,0 +1,23 @@
+\[
+\theta^*=\arg\min_\theta\;\mathbb{E}_{(D_{\mathrm{tr}},D_q)\sim\Pi}\!\left[-\sum_{(x,y)\in D_q}\log q_\theta(y\mid x,D_{\mathrm{tr}})\right] \tag{1}
+\]
+
+\[
+p_c=q_\theta(y_*=c\mid x_*,D_{\mathrm{tr}}),\qquad\hat y_*=\arg\max_c p_c \tag{2}
+\]
+
+\[
+\mathrm{BA}=\frac{1}{K}\sum_{k=1}^{K}\frac{\mathrm{TP}_k}{\mathrm{TP}_k+\mathrm{FN}_k} \tag{3}
+\]
+
+\[
+t^*=\arg\max_{t\in\mathcal{T}}\mathrm{BA}_{\mathrm{val}}(t),\qquad\hat y_*=\mathbf{1}[p_1\geq t^*] \tag{4}
+\]
+
+\[
+\bar p_c=\frac{1}{3}\sum_{b=0}^{2}q_\theta(y_*=c\mid x_*,D_{\mathrm{tr}}^{(b)}) \tag{5}
+\]
+
+\[
+a^*=\arg\max_{a\in\mathcal{A}}\mathrm{BA}_{\mathrm{val}}(a) \tag{6}
+\]

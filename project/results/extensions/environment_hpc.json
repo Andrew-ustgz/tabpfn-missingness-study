@@ -1,0 +1,20 @@
+{
+  "extension_sha256": "d3ddb78f1cc59914b5428b87622b1e134089160e2ba1795973095d60178866dc",
+  "base_config_sha256": "ad997bf568a2c44f229a0b8ff34921dabeca2e40bd53dc5374c754b56bc5a74d",
+  "main_raw_sha256": "825b1ecf0ab28c47bd20c4907c3ac5a8bd6c8ab47fa1ea518c08899657424626",
+  "python": "3.12.5 | packaged by Anaconda, Inc. | (main, Sep 12 2024, 18:27:27) [GCC 11.2.0]",
+  "host": "40fd909a1a28",
+  "gpu": "NVIDIA A800-SXM4-80GB MIG 2g.20gb",
+  "packages": {
+    "catboost": "1.2.8",
+    "torch": "2.5.1+cu124",
+    "tabpfn": "2.2.1",
+    "scikit-learn": "1.6.1",
+    "xgboost": "2.1.4",
+    "numpy": "2.1.3",
+    "scipy": "1.15.3",
+    "pandas": "2.2.3"
+  },
+  "mask_checks": "exact counts, protected driver, shared uniforms, nested masks passed",
+  "checkpoint_sha256": "cf8c519c01eaf1613ee91239006d57b1c806ff5f23ac1aeb1315ba1015210e49"
+}

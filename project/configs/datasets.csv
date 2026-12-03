@@ -1,0 +1,9 @@
+openml_id,name,version,target,n_samples,n_features,n_classes,minority_class_size,majority_class_size,missing_values,development,sha256,source_url,reference_url
+1510,wdbc,1,Class,569,30,2,212,357,0,True,e850cb4cc32dacf29d3fa639d0029cb45582d4838a62322e7b3fbac1b8452f1d,https://openml.org/data/v1/download/1592318/wdbc.arff,https://www.openml.org/d/1510
+59,ionosphere,1,class,351,34,2,126,225,0,False,bcbf8c656fe9a44a87df76003b9b2b6b36bfc52c01f0e316014cebbce9ccb701,https://openml.org/data/v1/download/59/ionosphere.arff,https://www.openml.org/d/59
+40,sonar,1,Class,208,60,2,97,111,0,False,bfd26fdabb55f092db0ad81642bd171b511b1cd48e3179a1c2262fb5dc87b944,https://openml.org/data/v1/download/40/sonar.arff,https://www.openml.org/d/40
+54,vehicle,1,Class,846,18,4,199,218,0,True,727ab4eb1bf76c0f01adccea696a07c690b5f1e25e15b3defc68c015360edf36,https://openml.org/data/v1/download/54/vehicle.arff,https://www.openml.org/d/54
+36,segment,1,class,2310,19,7,330,330,0,False,f54038600f6b8ab6cb6edf58887ba98c891781250b4140f5edeb74296e466854,https://openml.org/data/v1/download/36/segment.arff,https://www.openml.org/d/36
+182,satimage,1,class,6430,36,6,625,1531,0,False,85a02ca850ecd8a005f746fa4d4dfe543250d8da51ef90590ba9db0f31546850,https://openml.org/data/v1/download/3619/satimage.arff,https://www.openml.org/d/182
+1049,pc4,1,c,1458,37,2,178,1280,0,True,a257bbf9d05df9b6a12675e5a74da2b138c59591f24bc3866c68f8abc67624c1,https://openml.org/data/v1/download/53932/pc4.arff,https://www.openml.org/d/1049
+1494,qsar-biodeg,1,Class,1055,41,2,356,699,0,False,959bdf9d436405525d63b01c85d8d5f6f9d5f8ff90f9b1d163ef8b5d7255722c,https://openml.org/data/v1/download/1592286/qsar-biodeg.arff,https://www.openml.org/d/1494

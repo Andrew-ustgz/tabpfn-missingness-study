@@ -1,0 +1,7 @@
+﻿train_missing_rate,test_missing_rate,method,reference,n_datasets,n_nonzero,mean_delta_pp,W,rank_biserial,p_exact,p_holm6
+0.1,0.5,threshold_tuned,native,3,3,9.56094211156892,1.0,0.6666666666666666,0.5,1.0
+0.1,0.5,context_ensemble,native,4,3,0.6419271255470022,1.0,0.6666666666666666,0.5,1.0
+0.1,0.5,context_ensemble,native_12_estimators,4,3,0.8219399301135982,0.0,1.0,0.25,1.0
+0.5,0.5,threshold_tuned,native,3,3,10.587585065837107,0.0,1.0,0.25,1.0
+0.5,0.5,context_ensemble,native,4,3,-0.07486718834043948,2.0,-0.3333333333333333,0.75,1.0
+0.5,0.5,context_ensemble,native_12_estimators,4,2,-0.30146694869771673,0.0,-1.0,0.5,1.0

@@ -1,0 +1,75 @@
+{
+  "status": "success",
+  "rows": [
+    {
+      "case": "54_seed11_train50_test50",
+      "openml_id": 54,
+      "split_seed": 11,
+      "train_missing_rate": 0.5,
+      "test_missing_rate": 0.5,
+      "method": "native",
+      "threshold": null,
+      "balanced_accuracy": 0.6304924242424242,
+      "macro_f1": 0.6189491512072157,
+      "accuracy": 0.6294117647058823,
+      "roc_auc": null,
+      "class_recalls": [
+        0.8409090909090909,
+        0.3333333333333333,
+        0.5227272727272727,
+        0.825
+      ],
+      "origin": "pilot_reused",
+      "split_index": 0
+    },
+    {
+      "case": "54_seed11_train50_test50",
+      "openml_id": 54,
+      "split_seed": 11,
+      "train_missing_rate": 0.5,
+      "test_missing_rate": 0.5,
+      "method": "context_ensemble",
+      "threshold": null,
+      "balanced_accuracy": 0.6251082251082252,
+      "macro_f1": 0.6124423963133641,
+      "accuracy": 0.6235294117647059,
+      "roc_auc": null,
+      "class_recalls": [
+        0.8409090909090909,
+        0.30952380952380953,
+        0.5,
+        0.85
+      ],
+      "origin": "pilot_reused",
+      "split_index": 0
+    },
+    {
+      "case": "54_seed11_train50_test50",
+      "openml_id": 54,
+      "split_seed": 11,
+      "train_missing_rate": 0.5,
+      "test_missing_rate": 0.5,
+      "method": "native_12_estimators",
+      "threshold": null,
+      "balanced_accuracy": 0.6253787878787879,
+      "macro_f1": 0.6130783519081391,
+      "accuracy": 0.6235294117647059,
+      "roc_auc": null,
+      "class_recalls": [
+        0.8409090909090909,
+        0.3333333333333333,
+        0.4772727272727273,
+        0.85
+      ],
+      "origin": "pilot_reused",
+      "split_index": 0
+    }
+  ],
+  "selection": {},
+  "calls": [],
+  "reused_source_sha256": {
+    "results\\local_pilot_20261120\\54_train50_test50\\result.json": "dd9972eebb604f4a680795b7192479825912a9718192d1618f39b6b066bfe3c4",
+    "results\\local_pilot_20261120\\54_train50_test50\\predictions.npz": "6b1835f4b983eec404fd05020a50c14302b5ff893e3111f199d5094229ce067a",
+    "results\\local_pilot_20261120\\54_train50_test50\\selection.json": "43cff640253bf8d03ff9921d3fb8fda9b9b3769377dccb028b9b3c34604c54d1"
+  }
+}

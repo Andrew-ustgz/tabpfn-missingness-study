@@ -1,0 +1,23 @@
+{
+  "recorded_date": "2026-11-02",
+  "python": "3.12.5 (tags/v3.12.5:ff3bc82, Aug  6 2024, 20:45:27) [MSC v.1940 64 bit (AMD64)]",
+  "python_executable": "C:\\Users\\LEGION\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "cpu_logical_count": 20,
+  "gpu": {
+    "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "memory_mib": 8188,
+    "driver_version": "560.94"
+  },
+  "existing_packages": {
+    "torch": "2.5.1+cpu",
+    "tabpfn": null,
+    "scikit-learn": null,
+    "xgboost": null,
+    "numpy": "2.4.6",
+    "pandas": "3.0.6"
+  },
+  "experiment_environment_installed": false,
+  "cuda_execution_verified": false,
+  "checkpoint_downloaded_and_sha256_verified": true
+}

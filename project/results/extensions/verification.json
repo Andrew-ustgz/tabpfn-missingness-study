@@ -1,0 +1,19 @@
+{
+  "catboost_rows": 160,
+  "catboost_combined_rows": 960,
+  "mechanism_rows": 720,
+  "paired_mechanism_rows": 360,
+  "catboost_dataset_groups": 192,
+  "mechanism_dataset_groups": 144,
+  "shared_masks_across_models_verified": true,
+  "exact_paired_missing_rates_verified": true,
+  "main_raw_unchanged": true,
+  "main_raw_sha256": "825b1ecf0ab28c47bd20c4907c3ac5a8bd6c8ab47fa1ea518c08899657424626",
+  "extension_sha256": "d3ddb78f1cc59914b5428b87622b1e134089160e2ba1795973095d60178866dc",
+  "independent_45_driver_and_mask_conditions_verified": true,
+  "independent_160_original_mcar_masks_verified": true,
+  "independent_700_jobs_and_scores_verified": true,
+  "independent_summaries_and_paired_differences_verified": true,
+  "independent_clean_reuse_verified": true,
+  "independent_240_preprocessing_pairs_verified": true
+}

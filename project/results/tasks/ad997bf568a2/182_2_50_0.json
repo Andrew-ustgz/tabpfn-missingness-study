@@ -1,0 +1,21 @@
+{
+  "task": [
+    182,
+    2,
+    0.5,
+    0
+  ],
+  "config_sha256": "ad997bf568a2c44f229a0b8ff34921dabeca2e40bd53dc5374c754b56bc5a74d",
+  "balanced_accuracy": 0.8407110463427268,
+  "macro_f1": 0.8426213568089276,
+  "accuracy": 0.8724727838258165,
+  "roc_auc": null,
+  "preprocess_seconds": 1.830700784921646e-05,
+  "fit_seconds": 0.230981164611876,
+  "predict_seconds": 3.684631682932377,
+  "realized_train_missing_rate": 0.5004698030067393,
+  "realized_test_missing_rate": 0.5020304129946431,
+  "status": "success",
+  "error_type": "",
+  "error_message": ""
+}

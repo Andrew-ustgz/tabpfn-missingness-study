@@ -1,0 +1,56 @@
+[
+  {
+    "train_missing_rate": 0.1,
+    "method": "threshold_tuned",
+    "reference": "native",
+    "n_datasets": 3,
+    "equal_dataset_mean_delta_pp": 9.56094211156892,
+    "positive_dataset_means": 2,
+    "negative_dataset_means": 1
+  },
+  {
+    "train_missing_rate": 0.1,
+    "method": "context_ensemble",
+    "reference": "native",
+    "n_datasets": 4,
+    "equal_dataset_mean_delta_pp": 0.6419271255470022,
+    "positive_dataset_means": 2,
+    "negative_dataset_means": 1
+  },
+  {
+    "train_missing_rate": 0.1,
+    "method": "context_ensemble",
+    "reference": "native_12_estimators",
+    "n_datasets": 4,
+    "equal_dataset_mean_delta_pp": 0.8219399301135982,
+    "positive_dataset_means": 3,
+    "negative_dataset_means": 0
+  },
+  {
+    "train_missing_rate": 0.5,
+    "method": "threshold_tuned",
+    "reference": "native",
+    "n_datasets": 3,
+    "equal_dataset_mean_delta_pp": 10.587585065837107,
+    "positive_dataset_means": 3,
+    "negative_dataset_means": 0
+  },
+  {
+    "train_missing_rate": 0.5,
+    "method": "context_ensemble",
+    "reference": "native",
+    "n_datasets": 4,
+    "equal_dataset_mean_delta_pp": -0.07486718834043948,
+    "positive_dataset_means": 1,
+    "negative_dataset_means": 2
+  },
+  {
+    "train_missing_rate": 0.5,
+    "method": "context_ensemble",
+    "reference": "native_12_estimators",
+    "n_datasets": 4,
+    "equal_dataset_mean_delta_pp": -0.30146694869771673,
+    "positive_dataset_means": 0,
+    "negative_dataset_means": 2
+  }
+]

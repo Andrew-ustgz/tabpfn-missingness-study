@@ -1,0 +1,6 @@
+{
+  "strong_relative_case": 40,
+  "weak_relative_case": 1049,
+  "largest_gap_shrinkage_case": 54,
+  "selection_basis": "Post-hoc descriptive selection on all eight datasets; primary rate 50%; comparator fixed by five-split mean, not per-split oracle."
+}

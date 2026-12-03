@@ -1,0 +1,15 @@
+{
+  "raw_rows": 225,
+  "main_rows_reused": 75,
+  "new_predictions": 150,
+  "dataset_summary_groups": 45,
+  "overall_summary_groups": 15,
+  "paired_test_masks_and_seeds_verified": true,
+  "main_raw_sha256": "825b1ecf0ab28c47bd20c4907c3ac5a8bd6c8ab47fa1ea518c08899657424626",
+  "main_raw_unchanged": true,
+  "independent_matrix_and_scores_verified": true,
+  "independent_summaries_verified": true,
+  "all_75_baseline_rechecks_verified": true,
+  "runner_sha256_verified": true,
+  "pipeline_exit_verified": 0
+}

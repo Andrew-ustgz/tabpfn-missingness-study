@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="189.36pt" height="67.04pt" viewBox="0 0 189.36 67.04" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-21T16:01:33.293202</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.0, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 67.04 
+L 189.36 67.04 
+L 189.36 0 
+L 0 0 
+L 0 67.04 
+z
+" style="fill: none"/>
+  </g>
+  <g id="text_1">
+   <!-- $\mathrm{BA}=\frac{1}{K}\sum_{k=1}^{K}\frac{\mathrm{TP}_k}{\mathrm{TP}_k+\mathrm{FN}_k}$ -->
+   <g style="fill: #215e91" transform="translate(3.6 41.44)">
+    <text>
+     <tspan x="0" y="-0.278125" style="font-size: 22px; font-family: 'DejaVu Sans'; fill: #215e91">B</tspan>
+     <tspan x="15.092773" y="-0.278125" style="font-size: 22px; font-family: 'DejaVu Sans'; fill: #215e91">A</tspan>
+     <tspan x="34.428711" y="-0.278125" style="font-size: 22px; font-family: 'DejaVu Sans'; fill: #215e91">=</tspan>
+     <tspan x="58.523438" y="-7.840625" style="font-size: 15.4px; font-family: 'DejaVu Sans'; fill: #215e91">1</tspan>
+     <tspan x="81.915625" y="21.51875" style="font-size: 15.4px; font-family: 'DejaVu Sans'; fill: #215e91">=</tspan>
+     <tspan x="97.819434" y="21.51875" style="font-size: 15.4px; font-family: 'DejaVu Sans'; fill: #215e91">1</tspan>
+     <tspan x="108.992383" y="7.50625" style="font-size: 15.4px; font-family: 'DejaVu Sans'; fill: #215e91">T</tspan>
+     <tspan x="118.399316" y="7.50625" style="font-size: 15.4px; font-family: 'DejaVu Sans'; fill: #215e91">P</tspan>
+     <tspan x="131.992383" y="-10.150617" style="font-size: 15.4px; font-family: 'DejaVu Sans'; fill: #215e91">T</tspan>
+     <tspan x="137.497422" y="7.50625" style="font-size: 15.4px; font-family: 'DejaVu Sans'; fill: #215e91">+</tspan>
+     <tspan x="141.399316" y="-10.150617" style="font-size: 15.4px; font-family: 'DejaVu Sans'; fill: #215e91">P</tspan>
+     <tspan x="153.40123" y="7.50625" style="font-size: 15.4px; font-family: 'DejaVu Sans'; fill: #215e91">F</tspan>
+     <tspan x="162.259238" y="7.50625" style="font-size: 15.4px; font-family: 'DejaVu Sans'; fill: #215e91">N</tspan>
+     <tspan x="58.523438" y="7.50625" style="font-style: oblique; font-size: 15.4px; font-family: 'DejaVu Sans'; fill: #215e91">K</tspan>
+     <tspan x="69.997168" y="21.51875" style="font-style: oblique; font-size: 15.4px; font-family: 'DejaVu Sans'; fill: #215e91">k</tspan>
+     <tspan x="83.997168" y="-26.778125" style="font-style: oblique; font-size: 15.4px; font-family: 'DejaVu Sans'; fill: #215e91">K</tspan>
+     <tspan x="78.997168" y="-0.278125" style="font-size: 22px; font-family: 'DejaVu Sans Display'; fill: #215e91">∑</tspan>
+     <tspan x="127.83332" y="9.816242" style="font-style: oblique; font-size: 10.78px; font-family: 'DejaVu Sans'; fill: #215e91">k</tspan>
+     <tspan x="150.83332" y="-7.840625" style="font-style: oblique; font-size: 10.78px; font-family: 'DejaVu Sans'; fill: #215e91">k</tspan>
+     <tspan x="173.926543" y="9.816242" style="font-style: oblique; font-size: 10.78px; font-family: 'DejaVu Sans'; fill: #215e91">k</tspan>
+    </text>
+    <rect x="58.523438" y="-6.090625" width="10.09873" height="1.375"/>
+    <rect x="108.992383" y="-6.090625" width="71.597969" height="1.375"/>
+   </g>
+  </g>
+ </g>
+</svg>

@@ -1,0 +1,41 @@
+{
+  "sources_sha256": {
+    "results/extensions/catboost_summary_overall.csv": "48ec61a52485508a8a4b12a8587075596e1f10d9d73cefe2b8f8ef8a4decb78b",
+    "results/extensions/catboost_summary_by_dataset.csv": "87aca953596aaaabbc27c4369094cc4d14c0889ee13f641673eb15ac23eb36b8",
+    "results/local_stability_20261120/summary.csv": "73af26c89def95a92c685a5691ead12d60c21ca71953ce1c22ad75aa3cd0f30f",
+    "results/external_validation_20261120/summary.csv": "0ef4d275a781223fe24e61b06eb499e882a8b7537949087397aeea928a9e12f5",
+    "results/external_validation_20261120/paired_differences.csv": "1559f647fadf49c3d72d57cdeae584da4caf657010d39afe5c1d44fb4270dbf4",
+    "results/significance/tests.csv": "a9f69c3cdfea14298633fc839ede49dde6bf19f40d2234551623ab716b919945",
+    "results/significance/dataset_paired_differences.csv": "4d21a321835358b49ff33827364dc8b4e50dad3d8e4298c577473c49a29a43af",
+    "configs/datasets.csv": "857edd961479c9635f7c4acbf74abb690f9b08788d2337aca72257b429a801c9",
+    "results/local_pilot_20261120/results.csv": "ec1d3a2e3905a7a1a37608eb19e47faa86a21683b54ba650a0b64b29c26ea6fb",
+    "results\\local_pilot_20261120\\verification.json": "da85af0273c958681d37dedc784c30d985efacf6152307dd66f31e8303828256",
+    "results\\local_stability_20261120\\verification.json": "5e4517fea25a1062a504f597e5249d12dde8fe6b700c8d5b6f8de303d5b82d6e",
+    "results\\external_validation_20261120\\verification.json": "1df11e49b7fdb14df7eabba281691551d5ba786cd0cd2b23ddbcccc996e59f46",
+    "poster\\figures\\02_benchmark.png": "535835291f2d0bdd440f100a7c63c25ec2ef045e4329cdc911ed7fe81f76133d",
+    "poster\\figures\\02_benchmark.pdf": "970ffd9284df7e884a1085490d9c66f347efafd7e123f1f96fc79502323224ee",
+    "poster\\figures\\03_threshold_effects.png": "6f33752d99e7450cd5ab01a42ec486aaff04ac982e631c757f45329b4318f69c",
+    "poster\\figures\\03_threshold_effects.pdf": "0d5467bbed0c62f33f266578a305984080fb290ede7d9125e6ef13f495d81511",
+    "poster\\figures\\04_context_effects.png": "780b907a492c453cd4ee48867a01734296c01abae2369f3ef0b46e0a75a28935",
+    "poster\\figures\\04_context_effects.pdf": "a449fbb23c4f9e88a1b3985194adb316aefb9c914a8f72602f2cec2c857e682f",
+    "poster\\figures\\05_threshold_tradeoff.png": "303ac661df9495a6f3bf94373bb99281c5b4babaf09768175ecb1909c834c036",
+    "poster\\figures\\05_threshold_tradeoff.pdf": "4463bc16aa7f44db1128561a8510effe2dbde215b87640a2d3ce6f701676ec75",
+    "poster\\figures\\06_preprocessing_selection.png": "78036eacb548f827662858f8049e03b03cd9d29276039d495094865108993b41",
+    "poster\\figures\\06_preprocessing_selection.pdf": "0345b9a2fc7997942c242cc226ad6641a4a825c70364ed2900c2ce8a3c65d7dd"
+  },
+  "checkpoint_sha256": "cf8c519c01eaf1613ee91239006d57b1c806ff5f23ac1aeb1315ba1015210e49",
+  "writing_skill": {
+    "url": "https://github.com/K-Dense-AI/claude-scientific-writer/blob/main/.claude/skills/scientific-writing/SKILL.md",
+    "github_blob_sha": "bb4741e7264302bc5cee6cc1a42e521117728b2a",
+    "version": "2.1",
+    "retrieved": "2026-12-03",
+    "local_sha256": "f6026e7d79cd3133e9343a7d6e6c5e06f4ad061888efb6a73fcb95e073eebf67"
+  },
+  "review_status": "Automated numerical and layout checks; human scientific review not asserted.",
+  "report_pages": 14,
+  "word_count_markdown": 6601,
+  "exact_tests_independently_checked": 36,
+  "benchmark_holm_family": 30,
+  "external_holm_family": 6,
+  "pdf_sha256": "822a85d0ef09e1ac729741b80b0e36de506389a2a32276feb4ab1f0e8e70b4bb"
+}
